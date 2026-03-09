@@ -1,0 +1,54 @@
+այք~{"structure" : ["այք"], "tags" : {"T.POX.NOUN.PLU":[]}}
+անց~{"structure" : ["անց"], "tags" : {"POX.NOUN.G.PLU":[]}}
+անցից~{"structure" : ["անց","ից"], "tags" : {"T.POX.NOUN.A.PLU":[]}}
+անցով~{"structure" : ["անց","ով"], "tags" : {"T.POX.NOUN.C.PLU":[]}}
+անցում~{"structure" : ["անց","ում"], "tags" : {"T.POX.NOUN.L.PLU":[]}}
+անք~{"structure" : ["ան", "ք"], "tags" : {"T.POX.HA.SBJ.FUT.1.PLU.OMOO":[], "T.POX.HA.PTE.1.PLU.OMOO":[], "T.POX.COLL":[{"p":0,"n":false,"m":true,"v":"ANIM"}], "POX.NOUN":[{"p":0,"n":true,"m":true,"v":"ANIM"}]}}
+ենց~{"structure" : ["ենց"], "tags" : {"POX.NOUN.G.PLU":[]}}
+ենցից~{"structure" : ["ենց","ից"], "tags" : {"T.POX.NOUN.A.PLU":[]}}
+ենցով~{"structure" : ["ենց","ով"], "tags" : {"T.POX.NOUN.C.PLU":[]}}
+ենցում~{"structure" : ["ենց","ում"], "tags" : {"T.POX.NOUN.L.PLU":[]}}
+ոնց~{"structure" : ["ոնց"], "tags" : {"POX.NOUN.G.PLU":[]}}
+ոնցից~{"structure" : ["ոնց","ից"], "tags" : {"T.POX.NOUN.A.PLU":[]}}
+ոնցով~{"structure" : ["ոնց","ով"], "tags" : {"T.POX.NOUN.C.PLU":[]}}
+ոնցում~{"structure" : ["ոնց","ում"], "tags" : {"T.POX.NOUN.L.PLU":[]}}
+ոնք~{"structure" : ["ոնք"], "tags" : {"T.POX.NOUN": [], "T.POX.NOUN.PLU":[]}}
+ոց~{"structure" : ["ոց"], "tags" : {"POX.NOUN.G.PLU": [], "POX.NOUN.D.PLU": [], "POX.NOUN.A.PLU": [], "POX.NOUN.C.PLU":[]}}
+անոց~{"structure" : ["ան", "ոց"], "tags" : {"POX.NOUN":[]}, "meaning" : "-ոց shadows"}
+ունց~{"structure" : ["ունց"], "tags" : {"POX.NOUN.G.PLU":[]}}
+ունցից~{"structure" : ["ունց","ից"], "tags" : {"T.POX.NOUN.A.PLU":[]}}
+ունցով~{"structure" : ["ունց","ով"], "tags" : {"T.POX.NOUN.C.PLU":[]}}
+ունցում~{"structure" : ["ունց","ում"], "tags" : {"T.POX.NOUN.L.PLU":[]}}
+ունք~{"structure" : ["ուն","ք"], "tags" : {"T.POX.NOUN.PLU":[], "T.POX.NOUN":[]}}
+ներ~{"structure" : ["ն", "եր"], "tags" : {"POX.NOUN.PLU":[]}}
+ների~{"structure" : ["ն", "եր", "ի"], "tags" : {"POX.NOUN.G.PLU":[]}}
+ներից~{"structure" : ["ն", "եր", "ից"], "tags" : {"POX.NOUN.A.PLU":[]}}
+ներով~{"structure" : ["ն", "եր", "ով"], "tags" : {"POX.NOUN.C.PLU":[]}}
+ներում~{"structure" : ["ն", "եր", "ում"], "tags" : {"POX.NOUN.L.PLU":[]}}
+ները~{"structure" : ["ն", "եր", "ը"], "tags" : {"POX.NOUN.N.PLU":[]}}
+ներն~{"structure" : ["ն", "եր", "ն"], "tags" : {"POX.NOUN.N.PLU":[]}}
+եր~{"structure" : ["եր"], "tags" : {"POX.NOUN.PLU":[]}}
+երի~{"structure" : ["եր", "ի"], "tags" : {"POX.NOUN.G.PLU":[]}}
+երից~{"structure" : ["եր", "ից"], "tags" : {"POX.NOUN.A.PLU":[]}}
+երով~{"structure" : ["եր", "ով"], "tags" : {"POX.NOUN.C.PLU":[]}}
+երում~{"structure" : ["եր", "ում"], "tags" : {"POX.NOUN.L.PLU":[]}}
+երը~{"structure" : ["եր", "ը"], "tags" : {"POX.NOUN.N.PLU":[]}}
+երն~{"structure" : ["եր", "ն"], "tags" : {"POX.NOUN.N.PLU":[]}}
+արանի~{"structure" : ["արան", "ի"], "tags" : {"POX.NOUN.G":[]}}
+արանից~{"structure" : ["արան", "ից"], "tags" : {"POX.NOUN.A":[]}}
+արանով~{"structure" : ["արան", "ով"], "tags" : {"POX.NOUN.C":[]}}
+արանում~{"structure" : ["արան", "ում"], "tags" : {"POX.NOUN.L":[]}}
+արանը~{"structure" : ["արան", "ը"], "tags" : {"POX.NOUN.N":[]}}
+արանն~{"structure" : ["արան", "ն"], "tags" : {"POX.NOUN.N":[]}}
+անոցի~{"structure" : ["ան", "ոց", "ի"], "tags" : {"POX.NOUN.G":[]}}
+անոցից~{"structure" : ["ան", "ոց", "ից"], "tags" : {"POX.NOUN.A":[]}}
+անոցով~{"structure" : ["ան", "ոց", "ով"], "tags" : {"POX.NOUN.C":[]}}
+անոցում~{"structure" : ["ան", "ոց", "ում"], "tags" : {"POX.NOUN.L":[]}}
+անոցը~{"structure" : ["ան", "ոց", "ը"], "tags" : {"POX.NOUN.N":[]}}
+անոցն~{"structure" : ["ան", "ոց", "ն"], "tags" : {"POX.NOUN.N":[]}}
+ցիք~{"structure" : ["ցիք"], "tags" : {"POX.NOUN.PLU":[]}}
+ցից~{"structure" : ["ց", "ից"], "tags" : {"POX.NOUN.A":[]}}
+ցով~{"structure" : ["ց", "ով"], "tags" : {"POX.NOUN.C":[]}}
+ցում~{"structure" : ["ց", "ում"], "tags" : {"POX.NOUN.L":[]}}
+ցը~{"structure" : ["ց", "ը"], "tags" : {"POX.NOUN.N":[]}}
+ցն~{"structure" : ["ց", "ն"], "tags" : {"POX.NOUN.N":[]}}

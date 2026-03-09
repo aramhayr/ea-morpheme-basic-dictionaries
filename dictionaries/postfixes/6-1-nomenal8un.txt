@@ -1,0 +1,13 @@
+ապես~{"structure" : ["ա", "պես"], "tags" : {"POX.ADV.OUTN" : []}}
+եպես~{"structure" : ["ե", "պես"], "tags" : {"POX.ADV.OUTN" : []}}
+պես~{"structure" : ["պես"], "tags" : {"POX.ADV.OUTN" : []}}
+նապատիկ ~{"structure" : ["նապատիկ"], "tags" : {"POX.NUM.OUTN":[]}}
+ությամբ~{"structure" : ["ությամբ"], "family" : "ություն", "tags" : {"POX.NOUN.C.OUTN":[]}}
+ության~{"structure" : ["ութ", "յան"], "family" : "ություն", "tags" : {"POX.NOUN.G.OUTN":[]}}
+ություն~{"structure" : ["ություն"], "tags" : {"POX.NOUN.OUTN":[]}}
+ական~{"structure" : ["ա", "կ", "ա", "ն"], "tags" : {"POX.ADJ.OUTN":[],"POX.NOML.ONML":[]}}
+իա~{"structure" : ["ի","ա"], "tags" : {"POX.NOUN": [], "POX.FAM.ONML":[]}, "meaning" : "this to process «իա» ending foreign words" }
+ուհ~{"structure" : ["ուհ"], "family" : "ուհի", "tags" : {"NT.POX.NOUN.OUTN" : []}}
+իչ~{"structure" : ["իչ"], "tags" : {"POX.NOUN.OUTN": [], "POX.ADJ.OUTN":[]}}
+ությունք~{"structure" : ["ություն", "ք"], "tags" : {"POX.PLU":[]}, "meaning" : "ačaryan, ութիւնք"}
+ութիւն~{"structure" : ["ութիւն"], "tags" : {"POX.NOUN.OUTN":[]}}

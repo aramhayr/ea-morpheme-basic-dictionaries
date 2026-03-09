@@ -1,0 +1,496 @@
+աակ~{"structure" : ["ԱԱԿ"], "tags" : {"ABBR" : []}}
+աամկ~{"structure" : ["ԱԱՄԿ"], "tags" : {"ABBR" : []}}
+աաֆ~{"structure" : ["ԱԱՖ"], "tags" : {"ABBR" : []}}
+աբ~{"structure" : ["աբ"], "tags" : {"ABBR" : []}, "meaning" : "Արհեստականբանականություն"}
+աբք~{"structure" : ["աբք"], "tags" : {"ABBR" : []}, "meaning" : "Անմիջականբաղադրիչներիքերականություն"}
+ագկ~{"structure" : ["ԱԳԿ"], "tags" : {"ABBR" : []}}
+ադրբ~{"structure" : ["ադրբ"], "tags" : {"ABBR" : []}}
+ազգտտտտ~{"structure" : ["ԱզգՏՏՏՏ"], "tags" : {"ABBR" : []}}
+աէկ~{"structure" : ["ԱԷԿ"], "tags" : {"ABBR" : []}}
+աըն~{"structure" : ["աըն"], "tags" : {"ABBR" : []}, "meaning" : "ԱղբյուրիԸնդհանրականՆույնացուցիչ"}
+աժ~{"structure" : ["ԱԺ"], "tags" : {"ABBR" : []}}
+աիմ~{"structure":["ԱԻՄ"],"tags":{"ABBR":[]}}
+ակս~{"structure" : ["ակս"], "tags" : {"ABBR" : []}, "meaning" : "Առավելագույնկլանմանսկզբունք"}
+ահբ~{"structure" : ["ահբ"], "tags" : {"ABBR" : []}, "meaning" : "Անգլերեն-Հայերենբառարան"}
+աձ~{"structure" : ["աձ"], "tags" : {"ABBR" : []}}
+աղ~{"structure" : ["աղ"], "tags" : {"ABBR" : []}}
+ամկ~{"structure" : ["ԱՄԿ"], "tags" : {"ABBR" : []}}
+ամն~{"structure" : ["ԱՄՆ"], "tags" : {"ABBR" : []}}
+անգլ~{"structure" : ["անգլ"], "tags" : {"ABBR" : []}}
+անջ~{"structure" : ["անջ"], "tags" : {"ABBR" : []}}
+անվ~{"structure" : ["անվ"], "tags" : {"ABBR" : []}}
+ապկ~{"structure" : ["ԱՊԿ"], "tags" : {"ABBR" : []}}
+ապհ~{"structure":["ԱՊՀ"],"tags":{"ABBR":[]}}
+առ~{"structure" : ["առ"], "tags" : {"ABBR" : []}}
+առդր~{"structure" : ["Առդր"], "tags" : {"ABBR" : []}}
+աստ~{"structure" : ["աստ"], "tags" : {"ABBR" : []}}
+ավստ~{"structure" : ["ավստ"], "tags" : {"ABBR" : []}}
+ավստրալ~{"structure" : ["ավստրալ"], "tags" : {"ABBR" : []}}
+ատ~{"structure" : ["ԱՏ"], "tags" : {"ABBR" : []}}
+արաբ~{"structure" : ["արաբ"], "tags" : {"ABBR" : []}}
+արդ~{"structure" : ["արդ"], "tags" : {"ABBR" : []}}
+արլ~{"structure" : ["արլ"], "tags" : {"ABBR" : []}}
+արհմն~{"structure" : ["Արհմն"], "tags" : {"ABBR" : []}}
+արմ~{"structure" : ["արմ"], "tags" : {"ABBR" : []}}
+աօ~{"structure" : ["ԱՕ"], "tags" : {"ABBR" : []}}
+աօգկ~{"structure" : ["ԱՕԳԿ"], "tags" : {"ABBR" : []}}
+բաբ~{"structure" : ["բաբ"], "tags" : {"ABBR" : []}, "meaning":"Բառակազմական Ածանցների Բառադարան"}
+բբ~{"structure" : ["ԲԲ"], "tags" : {"ABBR" : []}}
+բբը~{"structure" : ["ԲԲԸ"], "tags" : {"ABBR" : []}}
+բբձ~{"structure" : ["ԲԲՁ"], "tags" : {"ABBR" : []}}
+բգա~{"structure" : ["ԲԳԱ"], "tags" : {"ABBR" : []}}
+բգկբ~{"structure":["բգկբ"],"tags":{"ABBR":[]},"family":"","meaning":"Բանվորա-գյուղացիական Կարմիր բանակ"}
+բդսմ~{"structure":["բդսմ"],"tags":{"ABBR":[]},"family":"","meaning":"bondage` discipline` dominance and submission` sadomasochism"}
+բելգ~{"structure" : ["բելգ"], "tags" : {"ABBR" : []}}
+բեհ~{"structure" : ["ԲԵՀ"], "tags" : {"ABBR" : []}}
+բժշկ~{"structure" : ["բժշկ"], "tags" : {"ABBR" : []}}
+բիբիսի~{"structure":["բիբիսի"],"tags":{"ABBR":[]},"family":"","meaning":"BBC"}
+բծ~{"structure" : ["բծ"], "tags" : {"ABBR" : []}, "meaning" : "Բովանդակությանծառ"}
+բկգկ~{"structure" : ["բկգկ"], "tags" : {"ABBR" : []}}
+բկմա~{"structure":["բկմա"],"tags":{"ABBR":[]},"family":"","meaning":"Բանակային Կենտրոնական Մարզական Ակումբ"}
+բհ~{"structure" : ["ԲՀ"], "tags" : {"ABBR" : []}}
+բհա~{"structure" : ["ԲՀԱ"], "tags" : {"ABBR" : []}}
+բձգ~{"structure" : ["բձգ"], "tags" : {"ABBR" : []}, "meaning" : "Բառարանային Ձեւերի Գանձարան"}
+բմ~{"structure" : ["ԲՄ"], "tags" : {"ABBR" : []}}
+բն~{"structure" : ["բն"], "tags" : {"ABBR" : []}}
+բուլդ~{"structure" : ["բուլդ"], "tags" : {"ABBR" : []}}
+բուլղ~{"structure" : ["բուլղ"], "tags" : {"ABBR" : []}}
+բուհ~{"structure" : ["բուհ"], "tags" : {"ABBR" : []}}
+բուրժ~{"structure" : ["բուրժ"], "tags" : {"ABBR" : []}}
+բպհմ~{"structure":["բպհմ"],"tags":{"ABBR":[]},"family":"","meaning":"բնապահպանո՞ւմ"}
+բսսհ~{"structure" : ["ԲՍՍՀ"], "tags" : {"ABBR" : []}}
+բրազ~{"structure" : ["բրազ"], "tags" : {"ABBR" : []}}
+բրբ~{"structure" : ["բրբ"], "tags" : {"ABBR" : []}}
+բրիտ~{"structure" : ["բրիտ"], "tags" : {"ABBR" : []}}
+բրփխ~{"structure" : ["բրփխ"], "tags" : {"ABBR" : []}}
+բցռ~{"structure" : ["բցռ"], "tags" : {"ABBR" : []}}
+գա~{"structure" : ["ԳԱ"], "tags" : {"ABBR" : []}}
+գաա~{"structure" : ["գաա"], "tags" : {"ABBR" : []}}
+գազպրոմ~{"structure":["գազպրոմ"],"tags":{"ABBR":[]},"family":"","meaning":"ձեռնարկություն` Գազովայա Պրոմիշլեննոստ"}
+գբ~{"structure" : ["ԳԲ"], "tags" : {"ABBR" : []}}
+գդհ~{"structure" : ["ԳԴՀ"], "tags" : {"ABBR" : []}}
+գեն~{"structure" : ["գեն"], "tags" : {"ABBR" : []}}
+գերմ~{"structure" : ["գերմ"], "tags" : {"ABBR" : []}}
+գիտ~{"structure" : ["գիտ"], "tags" : {"ABBR" : []}}
+գիտատեխ~{"structure" : ["գիտատեխ"], "tags" : {"ABBR" : []}}
+գլ~{"structure" : ["Գլ"], "tags" : {"ABBR" : []}}
+գխ~{"structure" : ["Գխ"], "tags" : {"ABBR" : []}}
+գկեմ~{"structure" : ["ԳԿԵՄ"], "tags" : {"ABBR" : []}}
+գկկ~{"structure" : ["ԳԿԿ"], "tags" : {"ABBR" : []}}
+գհ~{"structure" : ["ԳՀ"], "tags" : {"ABBR" : []}}
+գհէ~{"structure" : ["ԳՀԷ"], "tags" : {"ABBR" : []}}
+գհի~{"structure" : ["ԳՀԻ"], "tags" : {"ABBR" : []}}
+գմոլ~{"structure" : ["գմոլ"], "tags" : {"ABBR" : []}}
+գյուղատնտ~{"structure" : ["գյուղատնտ"], "tags" : {"ABBR" : []}}
+գս~{"structure" : ["գս"], "tags" : {"ABBR" : []}}
+գսմկ~{"structure" : ["ԳՍՄԿ"], "tags" : {"ABBR" : []}}
+գրկ~{"structure" : ["Գրկ"], "tags" : {"ABBR" : []}}
+գֆհ~{"structure" : ["ԳՖՀ"], "tags" : {"ABBR" : []}}
+դանի~{"structure" : ["դանի"], "tags" : {"ABBR" : []}, "meaning" : "դանիերեն"}
+դբ~{"structure" : ["դբ"], "tags" : {"ABBR" : []}}
+դդ~{"structure" : ["դդ"], "tags" : {"ABBR" : []}}
+դեկտ~{"structure" : ["դեկտ"], "tags" : {"ABBR" : []}}
+դկ~{"structure" : ["դկ"], "tags" : {"ABBR" : []}}
+դկլ~{"structure" : ["դկլ"], "tags" : {"ABBR" : []}}
+դձ~{"structure" : ["ԴՁ"], "tags" : {"ABBR" : []}}
+դմ~{"structure" : ["դմ"], "tags" : {"ABBR" : []}}
+դնթ~{"structure" : ["դնթ"], "tags" : {"ABBR" : []}}
+դոկտ~{"structure" : ["դոկտ"], "tags" : {"ABBR" : []}}
+դտ~{"structure" : ["ԴՏ"], "tags" : {"ABBR" : []}}
+եահ~{"structure" : ["ԵԱՀ"], "tags" : {"ABBR" : []}}
+եահկ~{"structure" : ["ԵԱՀԿ"], "tags" : {"ABBR" : []}, "meaning" : "ԵվրոպայումԱնվտանգությանևՀամագործակցությանԿազմակերպություն"}
+եատմ~{"structure" : ["եատմ"], "tags" : {"ABBR" : []}}
+եբվ~{"structure" : ["Եբվ"], "tags" : {"ABBR" : []}}
+եբր~{"structure" : ["եբր"], "tags" : {"ABBR" : []}}
+եգբ~{"structure" : ["եԳԲ"], "tags" : {"ABBR" : []}}
+եզգ~{"structure" : ["եզգ"], "tags" : {"ABBR" : []}}
+եհմֆ~{"structure":["եհմֆ"],"tags":{"ABBR":[]},"family":"","meaning":"Եվրոպայի հայկական միությունների ֆորում"}
+եպբհ~{"structure":["եպբհ"],"tags":{"ABBR":[]},"family":"","meaning":"Երևանի պետական բժշկական համալսարան"}
+եպլհ~{"structure":["եպլհ"],"tags":{"ABBR":[]},"family":"","meaning":"Բրյուսովի անվան պետական համալսարան"}
+եպհ~{"structure" : ["ԵՊՀ"], "tags" : {"ABBR" : []}}
+եռ~{"structure" : ["եռ"], "tags" : {"ABBR" : []}}
+եվ~{"structure" : ["ԵՎ"], "tags" : {"ABBR" : []}}
+երաժշտ~{"structure" : ["երաժշտ"], "tags" : {"ABBR" : []}}
+երկ~{"structure" : ["Երկ"], "tags" : {"ABBR" : []}}
+երկրբ~{"structure" : ["երկրբ"], "tags" : {"ABBR" : []}}
+երմմգհի~{"structure" : ["երմմգհի"], "tags" : {"ABBR" : []}}
+զենդ~{"structure" : ["զենդ"], "tags" : {"ABBR" : []}}
+զլմ~{"structure" : ["ԶԼՄ"], "tags" : {"ABBR" : []}}
+էէգ~{"structure" : ["ԷԷԳ"], "tags" : {"ABBR" : []}}
+էլշու~{"structure" : ["էլշու"], "tags" : {"ABBR" : []}}
+էկգ~{"structure" : ["ԷԿԳ"], "tags" : {"ABBR" : []}}
+էկվ~{"structure" : ["էկվ"], "tags" : {"ABBR" : []}}
+էհմ~{"structure" : ["ԷՀՄ"], "tags" : {"ABBR" : []}}
+էստ~{"structure" : ["էստ"], "tags" : {"ABBR" : []}}
+էվ~{"structure" : ["էվ"], "tags" : {"ABBR" : []}}
+ըենն~{"structure" : ["ԸԵՆՆ"], "tags" : {"ABBR" : []}}
+ըթմ~{"structure":["ըթմ"],"tags":{"ABBR":[]},"family":"","meaning":"Ընդհանրական Թյուրինգի մեքենա"}
+ըհ~{"structure" : ["ըհ"], "tags" : {"ABBR" : []}, "meaning" : "Ընդհանրականհոմանիշ"}
+ըհհն~{"structure" : ["ԸՀՀՆ"], "tags" : {"ABBR" : []}}
+ընդհ~{"structure" : ["Ընդհ"], "tags" : {"ABBR" : []}}
+ընտ~{"structure" : ["ընտ"], "tags" : {"ABBR" : []}}
+ըք~{"structure" : ["ԸՔ"], "tags" : {"ABBR" : []}}
+թհ~{"structure" : ["թհ"], "tags" : {"ABBR" : []}}
+թհգ~{"structure" : ["թհգ"], "tags" : {"ABBR" : []}}
+թհմ~{"structure" : ["ԹՀՄ"], "tags" : {"ABBR" : []}}
+թհտ~{"structure" : ["թհտ"], "tags" : {"ABBR" : []}, "meaning" : "ԹվայինՀումանիտարտեխնոլոգիաներ"}
+թղթ~{"structure" : ["թղթ"], "tags" : {"ABBR" : []}}
+թմմ~{"structure" : ["ԹՄՄ"], "tags" : {"ABBR" : []}}
+թոխար~{"structure" : ["թոխար"], "tags" : {"ABBR" : []}, "meaning" : "թոխարերեն"}
+թուրք~{"structure" : ["թուրք"], "tags" : {"ABBR" : []}}
+թուրքմ~{"structure" : ["թուրքմ"], "tags" : {"ABBR" : []}}
+թտմ~{"structure":["թտմ"],"tags":{"ABBR":[]},"family":"","meaning":"Թվաբանական տրամաբանական միավոր"}
+թրգմ~{"structure" : ["թրգմ"], "tags" : {"ABBR" : []}}
+ժաֆ~{"structure" : ["ԺԱՖ"], "tags" : {"ABBR" : []}}
+ժեկ~{"structure" : ["ԺԵԿ"], "tags" : {"ABBR" : []}}
+ժկխ~{"structure" : ["ԺԿխ"], "tags" : {"ABBR" : []}}
+ժկս~{"structure" : ["ԺԿՍ"], "tags" : {"ABBR" : []}}
+ժհբ~{"structure" : ["ժհբ"], "tags" : {"ABBR" : []}, "meaning" : "ԺամանակակիցՀայոցլեզվիբացատրականբառարան"}
+ժհլբբ~{"structure" : ["ԺՀԼԲԲ"], "tags" : {"ABBR" : []}, "meaning" : "Ժամանակակից հայոց լեզվի բացատրական բառարան"}
+ժող~{"structure" : ["ժող"], "tags" : {"ABBR" : []}}
+ժողկոմխորհ~{"structure" : ["ժողկոմխորհ"], "tags" : {"ABBR" : []}}
+ժտնց~{"structure":["ժտնց"],"tags":{"ABBR":[]},"family":"","meaning":"ժողովրդական տնտեսության նվաճումների ցուցահանդես"}
+իլ~{"structure":["իլ"],"tags":{"ABBR":[]},"family":"","meaning":"ռուս. Ильюшин"}
+իլիպ~{"structure":["իլիպ"],"tags":{"ABBR":[]},"family":"","meaning":"Իրաքի և Լևանտի իսլամական պետություն"}
+իխսհ~{"structure" : ["ԻԽՍՀ"], "tags" : {"ABBR" : []}}
+իմ~{"structure" : ["ԻՄ"], "tags" : {"ABBR" : []}}
+ինստ~{"structure" : ["ինստ"], "tags" : {"ABBR" : []}}
+իսպ~{"structure" : ["իսպ"], "tags" : {"ABBR" : []}}
+իսսհ~{"structure" : ["ԻՍՍՀ"], "tags" : {"ABBR" : []}}
+իտալ~{"structure" : ["իտալ"], "tags" : {"ABBR" : []}}
+ից~{"structure" : ["ից"], "tags" : {"ABBR" : []}, "meaning" : "Իմաստայինցանց"}
+լատ~{"structure" : ["լատ"], "tags" : {"ABBR" : []}}
+լգբտ~{"structure":["լգբտ"],"tags":{"ABBR":[]},"family":"","meaning":"լեսբի; գեյ; բիսեքսուալ եւ տրանսգենդեր"}
+լեզգ~{"structure" : ["լեզգ"], "tags" : {"ABBR" : []}}
+լենֆիլմ~{"structure":["լենֆիլմ"],"tags":{"ABBR":[]},"family":"","meaning":"կինոստուդիա"}
+լժհ~{"structure" : ["ԼԺՀ"], "tags" : {"ABBR" : []}}
+լիակտ~{"structure" : ["լիակտ"], "tags" : {"ABBR" : []}}
+լկ~{"structure" : ["ԼԿ"], "tags" : {"ABBR" : []}}
+լհգ~{"structure" : ["ԼՀԳ"], "tags" : {"ABBR" : []}}
+լձս~{"structure":["լձս"],"tags":{"ABBR":[]},"family":"","meaning":"լեզվական ձեւափոխումների սարք"}
+լղիմ~{"structure":["լղիմ"],"tags":{"ABBR":[]},"family":"","meaning":"Լեռնային Ղարաբաղի ինքնավար մարզ"}
+լմ~{"structure" : ["լմ"], "tags" : {"ABBR" : []}}
+լշ~{"structure" : ["լշ"], "tags" : {"ABBR" : []}}
+լս~{"structure" : ["լս"], "tags" : {"ABBR" : []}}
+խգ~{"structure" : ["ԽԳ"], "tags" : {"ABBR" : []}}
+խգա~{"structure" : ["ԽԳԱ"], "tags" : {"ABBR" : []}}
+խգբ~{"structure" : ["խԳԲ"], "tags" : {"ABBR" : []}}
+խմկկ~{"structure" : ["ԽՄԿԿ"], "tags" : {"ABBR" : []}}
+խսհ~{"structure" : ["ԽՍՀ"], "tags" : {"ABBR" : []}}
+խսհմ~{"structure" : ["ԽՍՀՄ"], "tags" : {"ABBR" : []}}
+ծավ~{"structure" : ["ծավ"], "tags" : {"ABBR" : []}}
+ծն~{"structure" : ["ծն"], "tags" : {"ABBR" : []}}
+ծնթգր~{"structure" : ["Ծնթգր"], "tags" : {"ABBR" : []}}
+կազմ~{"structure" : ["կազմ"], "tags" : {"ABBR" : []}}
+կալ~{"structure" : ["կալ"], "tags" : {"ABBR" : []}}
+կար~{"structure" : ["կար"], "tags" : {"ABBR" : []}}
+կգ~{"structure" : ["կգ"], "tags" : {"ABBR" : []}}
+կգկ~{"structure" : ["ԿԳԿ"], "tags" : {"ABBR" : []}}
+կդ~{"structure" : ["կդ"], "tags" : {"ABBR" : []}}
+կելտ~{"structure" : ["կելտ"], "tags" : {"ABBR" : []}}
+կենսբ~{"structure" : ["կենսբ"], "tags" : {"ABBR" : []}}
+կենտր~{"structure" : ["կենտր"], "tags" : {"ABBR" : []}}
+կզք~{"structure" : ["կզք"], "tags" : {"ABBR" : []}}
+կէվ~{"structure" : ["ԿէՎ"], "tags" : {"ABBR" : []}}
+կժդհ~{"structure" : ["ԿԺԴՀ"], "tags" : {"ABBR" : []}}
+կիրգ~{"structure" : ["կիրգ"], "tags" : {"ABBR" : []}}
+կկ~{"structure" : ["ԿԿ"], "tags" : {"ABBR" : []}}
+կկալ~{"structure" : ["կկալ"], "tags" : {"ABBR" : []}}
+կձմ~{"structure":["կձմ"],"tags":{"ABBR":[]},"family":"","meaning":"կենտրոնական ձեւափոխիչ միավոր"}
+կմ~{"structure" : ["կմ"], "tags" : {"ABBR" : []}}
+կմոլ~{"structure" : ["կմոլ"], "tags" : {"ABBR" : []}}
+կշ~{"structure" : ["կշ"], "tags" : {"ABBR" : []}}
+կոլտնտ~{"structure" : ["կոլտնտ"], "tags" : {"ABBR" : []}}
+կոնկակաֆ~{"structure":["կոնկակաֆ"],"tags":{"ABBR":[]},"family":"","meaning":"Confederation of North` Central American and Caribbean Association Football"}
+կուլտ~{"structure" : ["կուլտ"], "tags" : {"ABBR" : []}}
+կոքսաքիմ~{"structure" : ["կոքսաքիմ"], "tags" : {"ABBR" : []}}
+կպ~{"structure" : ["ԿՊ"], "tags" : {"ABBR" : []}}
+կվհ~{"structure" : ["ԿՎՀ"], "tags" : {"ABBR" : []}}
+կվտ~{"structure" : ["կվտ"], "tags" : {"ABBR" : []}}
+կրթ~{"structure" : ["կրթ"], "tags" : {"ABBR" : []}}
+կցվ~{"structure" : ["կցվ"], "tags" : {"ABBR" : []}}
+կֆկտհ~{"structure" : ["կֆկտհ"], "tags" : {"ABBR" : []}}
+հա~{"structure" : ["հա"], "tags" : {"ABBR" : []}}
+հաբ~{"structure" : ["ՀԱԲ"], "tags" : {"ABBR" : []}, "meaning" : "Հ. Աճառեան, Հայերէն արմատական բառարան"}
+հալ~{"structure" : ["հալ"], "tags" : {"ABBR" : []}}
+հած~{"structure" : ["հած"], "tags" : {"ABBR" : []}}
+հահգբ~{"structure":["հահգբ"],"tags":{"ABBR":[]},"family":"","meaning":"Հայաստանի ազատագրության հայ գաղտնի բանակ"}
+համգգա~{"structure" : ["ՀամԳԳԱ"], "tags" : {"ABBR" : []}}
+համլկեմ~{"structure" : ["ՀամԼԿԵՄ"], "tags" : {"ABBR" : []}}
+համկ~{"structure" : ["համկ"], "tags" : {"ABBR" : []}, "meaning" : "ՀայաստանիԱռաջադիմականՄիացյալԿոմունիստականԿուսակցություն"}
+հայ~{"structure" : ["Հայ"], "tags" : {"ABBR" : []}}
+հայկ~{"structure" : ["հայկ"], "tags" : {"ABBR" : []}}
+հապկ~{"structure":["հապկ"],"tags":{"ABBR":[]},"family":"","meaning":"Հավաքական անվտանգության պայմանագրի կազմակերպություն"}
+հաս~{"structure" : ["հաս"], "tags" : {"ABBR" : []}}
+հբըմ~{"structure" : ["ՀԲԸՄ"], "tags" : {"ABBR" : []}}
+հգ~{"structure" : ["հգ"], "tags" : {"ABBR" : []}}
+հգն~{"structure" : ["Հգն"], "tags" : {"ABBR" : []}}
+հելլեն~{"structure" : ["հելլեն"], "tags" : {"ABBR" : []}}
+հեղ~{"structure" : ["հեղ"], "tags" : {"ABBR" : []}}
+հեմ~{"structure" : ["ՀԵՄ"], "tags" : {"ABBR" : []}}
+հենց~{"structure" : ["հենց"], "tags" : {"ABBR" : []}, "meaning" : "ՀամընդհանուրԵզակիՆույնացուցիչ"}
+հզ~{"structure" : ["հզ"], "tags" : {"ABBR" : []}}
+հէկ~{"structure" : ["հէկ"], "tags" : {"ABBR" : []}}
+հթ~{"structure" : ["հթ"], "tags" : {"ABBR" : []}}
+հթմ~{"structure":["հթմ"],"tags":{"ABBR":[]},"family":"","meaning":"հատուկ Թյուրինգի մեքենա"}
+հթտ~{"structure" : ["հթտ"], "tags" : {"ABBR" : []}, "meaning" : "հայկականթվանշայինտեխնոլոգիաներ"}
+հլ~{"structure" : ["հլ"], "tags" : {"ABBR" : []}}
+հլբբ~{"structure" : ["ՀԼԲԲ"], "tags" : {"ABBR" : []}, "meaning" : "Հայոց լեզվի բարբառային բառարան"}
+հլկ~{"structure" : ["հլկ"], "tags" : {"ABBR" : []}, "meaning" : "հաշվողականլեզվաբանությանկենտրոն"}
+հլկեմ~{"structure":["հլկեմ"],"tags":{"ABBR":[]},"family":"","meaning":"Հայաստանի լենինյան կոմունիստական երիտասարդական միություն"}
+հխ~{"structure" : ["Հխ"], "tags" : {"ABBR" : []}}
+հխսհ~{"structure" : ["ՀԽՍՀ"], "tags" : {"ABBR" : []}}
+հկ~{"structure" : ["հկ"], "tags" : {"ABBR" : []}}
+հկկ~{"structure" : ["ՀԿԿ"], "tags" : {"ABBR" : []}}
+հհ~{"structure" : ["հհ"], "tags" : {"ABBR" : []}}
+հհբ~{"structure" : ["հհբ"], "tags" : {"ABBR" : []}, "meaning" : "ԲառգիրքՀայկազեանլեզուի"}
+հհկ~{"structure" : ["ՀՀԿ"], "tags" : {"ABBR" : []}}
+հղ~{"structure" : ["հղ"], "tags" : {"ABBR" : []}}
+հղկ~{"structure" : ["հղկ"], "tags" : {"ABBR" : []}}
+հճուկ~{"structure":["հճուկ"],"tags":{"ABBR":[]},"family":"","meaning":"Հայկական ճարտարապետական ուսումնասիրող կազմակերպություն"}
+հմ~{"structure" : ["հմ"], "tags" : {"ABBR" : []}}
+հմըմ~{"structure" : ["ՀՄԸՄ"], "tags" : {"ABBR" : []}}
+հմմ~{"structure" : ["ՀՄՄ"], "tags" : {"ABBR" : []}}
+հմմտ~{"structure" : ["հմմտ"], "tags" : {"ABBR" : []}}
+հմպտ~{"structure" : ["հմպտ"], "tags" : {"ABBR" : []}, "meaning" : "համապատասխանաբար"}
+հմօ~{"structure" : ["ՀՄՕ"], "tags" : {"ABBR" : []}}
+հյդ~{"structure" : ["ՀՅԴ"], "tags" : {"ABBR" : []}}
+հյուբշ~{"structure" : ["հյուբշ"], "tags" : {"ABBR" : []}, "meaning" : "Հյուբշման"}
+հն~{"structure" : ["հն"], "tags" : {"ABBR" : []}}
+հնդ~{"structure" : ["հնդ"], "tags" : {"ABBR" : []}}
+հնդիրան~{"structure" : ["հնդիրան"], "tags" : {"ABBR" : []}, "meaning" : "Հնդիրանական"}
+հոլ~{"structure" : ["հոլ"], "tags" : {"ABBR" : []}}
+հոկտ~{"structure" : ["հոկտ"], "tags" : {"ABBR" : []}}
+հուն~{"structure" : ["հուն"], "tags" : {"ABBR" : []}}
+հունգ~{"structure" : ["հունգ"], "tags" : {"ABBR" : []}}
+հունվ~{"structure" : ["հունվ"], "tags" : {"ABBR" : []}}
+հպբտ~{"structure":["հպբտ"],"tags":{"ABBR":[]},"family":"","meaning":"բնապահպանո՞ւմ"}
+հպճհ~{"structure":["հպճհ"],"tags":{"ABBR":[]},"family":"","meaning":"Հայաստանի պետական ճարտարագիտական համալսարան"}
+հպմհ~{"structure" : ["հպմհ"], "tags" : {"ABBR" : []}, "meaning" : "հայկականպետականմանկավարժականհամալսարան"}
+հռոմ~{"structure" : ["հռոմ"], "tags" : {"ABBR" : []}}
+հս~{"structure" : ["հս"], "tags" : {"ABBR" : []}}
+հսկ~{"structure" : ["հսկ"], "tags" : {"ABBR" : []}}
+հսկովկաս~{"structure" : ["հսկովկաս"], "tags" : {"ABBR" : []}, "meaning" : "Հյուսիսկովկասյան"}
+հսհ~{"structure" : ["ՀՍՀ"], "tags" : {"ABBR" : []}}
+հսսհ~{"structure" : ["ՀՍՍՀ"], "tags" : {"ABBR" : []}}
+հսսռ~{"structure":["հսսռ"],"tags":{"ABBR":[]},"family":"","meaning":"Հայկական Սովետական Սոցիալիստական Ռեսպուբլիկա"}
+հսֆհ~{"structure":["հսֆհ"],"tags":{"ABBR":[]},"family":"","meaning":"Հարավսլավական Սոցիալիստական Ֆեդերատիվ Հանրապետություն"}
+հվ~{"structure" : ["հվ"], "tags" : {"ABBR" : []}}
+հտ~{"structure" : ["հտ"], "tags" : {"ABBR" : []}}
+հրըմ~{"structure" : ["ՀՐԸՄ"], "tags" : {"ABBR" : []}}
+հրտ~{"structure" : ["հրտ"], "tags" : {"ABBR" : []}}
+հց~{"structure" : ["հց"], "tags" : {"ABBR" : []}}
+հօկ~{"structure" : ["ՀՕԿ"], "tags" : {"ABBR" : []}}
+հօմ~{"structure" : ["ՀՕՄ"], "tags" : {"ABBR" : []}}
+ձեռ~{"structure" : ["ձեռ"], "tags" : {"ABBR" : []}}
+ղն~{"structure" : ["ղն"], "tags" : {"ABBR" : []}}
+ճարտ~{"structure" : ["ճարտ"], "tags" : {"ABBR" : []}}
+մագա~{"structure":["մագա"],"tags":{"ABBR":[]},"family":"","meaning":"Make America Great Again"}
+մաթ~{"structure" : ["մաթ"], "tags" : {"ABBR" : []}}
+մակ~{"structure" : ["մակ"], "tags" : {"ABBR" : []}}
+մահ~{"structure" : ["մահ"], "tags" : {"ABBR" : []}}
+մանրբուրժ~{"structure" : ["մանրբուրժ"], "tags" : {"ABBR" : []}}
+մգ~{"structure" : ["մգ"], "tags" : {"ABBR" : []}}
+մգա~{"structure" : ["ՄԳԱ"], "tags" : {"ABBR" : []}}
+մգէվ~{"structure" : ["ՄգէՎ"], "tags" : {"ABBR" : []}}
+մեքս~{"structure" : ["մեքս"], "tags" : {"ABBR" : []}}
+մթն~{"structure" : ["մթն"], "tags" : {"ABBR" : []}}
+մժհ~{"structure" : ["ՄԺՀ"], "tags" : {"ABBR" : []}}
+միգ~{"structure" : ["միգ"], "tags" : {"ABBR" : []}}
+միցկ~{"structure":["միցկ"],"tags":{"ABBR":[]},"family":"","meaning":"Մարդու իրավունքների և Ցեղասպանագիտության կենտրոն"}
+մլ~{"structure" : ["մլ"], "tags" : {"ABBR" : []}}
+մլն~{"structure" : ["մլն"], "tags" : {"ABBR" : []}}
+մլրդ~{"structure" : ["մլրդ"], "tags" : {"ABBR" : []}}
+մկ~{"structure" : ["մկ"], "tags" : {"ABBR" : []}}
+մկմ~{"structure" : ["մկմ"], "tags" : {"ABBR" : []}}
+մկվրկ~{"structure" : ["մկվրկ"], "tags" : {"ABBR" : []}}
+մհա~{"structure" : ["ՄՀԱ"], "tags" : {"ABBR" : []}}
+մհբ~{"structure" : ["ՄՀԲ"], "tags" : {"ABBR" : []}, "meaning" : "Միջին հայերենի բառարան"}
+մհց~{"structure" : ["Մհց"], "tags" : {"ABBR" : []}}
+մղ~{"structure" : ["մղ"], "tags" : {"ABBR" : []}}
+մմ~{"structure" : ["մմ"], "tags" : {"ABBR" : []}}
+մոբ~{"structure":["մոբ"],"tags":{"ABBR":[]},"family":"","meaning":"մակբայական ՈԲ"}
+մոլ~{"structure" : ["մոլ"], "tags" : {"ABBR" : []}}
+մոլդավ~{"structure" : ["մոլդավ"], "tags" : {"ABBR" : []}}
+մոնղ~{"structure" : ["մոնղ"], "tags" : {"ABBR" : []}}
+մոսֆիլմ~{"structure":["մոսֆիլմ"],"tags":{"ABBR":[]},"family":"","meaning":"կինոստուդիա"}
+մու~{"structure" : ["մու"], "tags" : {"ABBR" : []}}
+մպմդ~{"structure":["մպմդ"],"tags":{"ABBR":[]},"family":"","meaning":"մանկապատանեկան մարզական դպրոցներ"}
+մջնկլ~{"structure" : ["Մջնկլ"], "tags" : {"ABBR" : []}}
+մռ~{"structure" : ["ՄՌ"], "tags" : {"ABBR" : []}}
+մվա~{"structure" : ["Մվա"], "tags" : {"ABBR" : []}}
+մտզ~{"structure" : ["մտզ"], "tags" : {"ABBR" : []}, "meaning" : "տրակտորիգործարան"}
+մքս~{"structure" : ["մքս"], "tags" : {"ABBR" : []}}
+մօ~{"structure" : ["ՄՕ"], "tags" : {"ABBR" : []}}
+մօհմ~{"structure" : ["մօհմ"], "tags" : {"ABBR" : []}}
+յա~{"structure" : ["Յա"], "tags" : {"ABBR" : []}}
+յո~{"structure" : ["Յո"], "tags" : {"ABBR" : []}}
+յունեսկօ~{"structure" : ["ՅՈՒՆԵՍԿՕ"], "tags" : {"ABBR" : []}}
+յունիսեֆ~{"structure":["յունիսեֆ"],"tags":{"ABBR":[]},"family":"","meaning":"United Nations International Children\u0027s Emergency Fund"}
+նասա~{"structure":["նասա"],"tags":{"ABBR":[]},"family":"","meaning":"National Aeronautics and Space Administration"}
+նատօ~{"structure" : ["նատօ"], "tags" : {"ABBR" : []}, "meaning" : "NATO-NorthAtlanticTreatyOrganization"}
+նբգ~{"structure" : ["ՆԲԳ"], "tags" : {"ABBR" : []}}
+նգժկ~{"structure":["նգժկ"],"tags":{"ABBR":[]},"family":"","meaning":"Ներքին Գործերի Ժողկո՞մ"}
+նգն~{"structure":["նգն"],"tags":{"ABBR":[]},"family":"","meaning":"Ներքին գործերի նախարարություն"}
+նե~{"structure" : ["Նե"], "tags" : {"ABBR" : []}}
+նեվ~{"structure":["նեվ"],"tags":{"ABBR":[]},"family":"","meaning":"Թյուրինգի մեքենայի ներկա վիճակ"}
+նիդերլ~{"structure" : ["նիդերլ"], "tags" : {"ABBR" : []}}
+նխ~{"structure" : ["Նխ"], "tags" : {"ABBR" : []}}
+նխլ~{"structure" : ["ՆԽԼ"], "tags" : {"ABBR" : []}}
+նծ~{"structure" : ["ՆԾ"], "tags" : {"ABBR" : []}}
+նկ~{"structure" : ["նկ"], "tags" : {"ABBR" : []}}
+նհբ~{"structure" : ["նհբ"], "tags" : {"ABBR" : []}, "meaning" : "ՆորՀայկազեանբառագիրք"}
+նոյեմբ~{"structure" : ["նոյեմբ"], "tags" : {"ABBR" : []}}
+նորվ~{"structure" : ["նորվ"], "tags" : {"ABBR" : []}}
+նպ~{"structure" : ["նպ"], "tags" : {"ABBR" : []}}
+նվբկ~{"structure" : ["նվբկ"], "tags" : {"ABBR" : []}}
+նտ~{"structure" : ["նտ"], "tags" : {"ABBR" : []}}
+նց~{"structure" : ["նց"], "tags" : {"ABBR" : []}}
+շվեդ~{"structure" : ["շվեդ"], "tags" : {"ABBR" : []}}
+շտս~{"structure":["շտս"],"tags":{"ABBR":[]},"family":"","meaning":"շարակարգման տրամաբանական սարք"}
+շրջլկեմ~{"structure":["շրջլկեմ"],"tags":{"ABBR":[]},"family":"","meaning":"շրջանային ԼԿԵՄ"}
+ոբ~{"structure" : ["ՈԲ"], "tags" : {"ABBR" : []}}
+ոբբ~{"structure" : ["ոԲԲ"], "tags" : {"ABBR" : []}}
+ոհ~{"structure" : ["ՈՀ"], "tags" : {"ABBR" : []}}
+ոոբ~{"structure" : ["ոՈԲ"], "tags" : {"ABBR" : []}}
+ու~{"structure" : ["Ու"], "tags" : {"ABBR" : []}}
+ուեֆա~{"structure":["ուեֆա"],"tags":{"ABBR":[]},"family":"","meaning":"Union of European Football Associations"}
+ուզբ~{"structure" : ["Ուզբ"], "tags" : {"ABBR" : []}}
+ուխ~{"structure" : ["ուխ"], "tags" : {"ABBR" : []}, "meaning" : "ուղիղխնդիր"}
+ուխսհ~{"structure":["ուխսհ"],"tags":{"ABBR":[]},"family":"","meaning":"Ուկրաինական Խորհրդային Սոցիալիստական Հանրապետություն"}
+ուկր~{"structure" : ["ուկր"], "tags" : {"ABBR" : []}}
+ուհա~{"structure":["ուհա"],"tags":{"ABBR":[]},"family":"","meaning":"Ուրախների և հնարամիտների ակումբ - КВН"}
+ուս~{"structure" : ["ուս"], "tags" : {"ABBR" : []}}
+ուրարտ~{"structure" : ["ուրարտ"], "tags" : {"ABBR" : []}}
+չժհ~{"structure" : ["ՉԺՀ"], "tags" : {"ABBR" : []}}
+չկկ~{"structure" : ["ՉԿԿ"], "tags" : {"ABBR" : []}}
+չպ~{"structure" : ["Չպ"], "tags" : {"ABBR" : []}}
+պակ~{"structure":["ՊԱԿ"],"tags":{"ABBR":[]}}
+պար~{"structure" : ["պար"], "tags" : {"ABBR" : []}}
+պարսկ~{"structure" : ["պարսկ"], "tags" : {"ABBR" : []}}
+պբհ~{"structure" : ["ՊԲՀ"], "tags" : {"ABBR" : []}}
+պբտ~{"structure" : ["ՊԲՏ"], "tags" : {"ABBR" : []}}
+պետ~{"structure" : ["պետ"], "tags" : {"ABBR" : []}}
+պետշին~{"structure" : ["պետշին"], "tags" : {"ABBR" : []}}
+պզ~{"structure" : ["պզ"], "tags" : {"ABBR" : []}}
+պհբ~{"structure" : ["ՊՀԲ"], "tags" : {"ABBR" : []}}
+պհլ~{"structure" : ["պհլ"], "tags" : {"ABBR" : []}}
+պշէկ~{"structure" : ["ՊՇԷԿ"], "tags" : {"ABBR" : []}}
+պոբ~{"structure" : ["պՈԲ"], "tags" : {"ABBR" : []}}
+պորտուգ~{"structure" : ["պորտուգ"], "tags" : {"ABBR" : []}}
+պս~{"structure" : ["պս"], "tags" : {"ABBR" : []}}
+պր~{"structure" : ["պր"], "tags" : {"ABBR" : []}}
+պրն~{"structure":["պրն"],"tags":{"ABBR":[]},"family":"","meaning":"պարոն"}
+պրոֆ~{"structure" : ["պրոֆ"], "tags" : {"ABBR" : []}}
+պֆ~{"structure" : ["պֆ"], "tags" : {"ABBR" : []}}
+ջէկ~{"structure" : ["ՋԷԿ"], "tags" : {"ABBR" : []}}
+ջլ~{"structure" : ["ջլ"], "tags" : {"ABBR" : []}}
+ջր~{"structure" : ["ջր"], "tags" : {"ABBR" : []}}
+ռադ~{"structure" : ["ռադ"], "tags" : {"ABBR" : []}}
+ռազմ~{"structure" : ["ռազմ"], "tags" : {"ABBR" : []}}
+ռակ~{"structure" : ["ՌԱԿ"], "tags" : {"ABBR" : []}}
+ռդ~{"structure" : ["ռդ"], "tags" : {"ABBR" : []}, "meaning" : "ՌուսաստանիԴաշնություն"}
+ռեժ~{"structure" : ["ռեժ"], "tags" : {"ABBR" : []}}
+ռզֆ~{"structure" : ["ռզֆ"], "tags" : {"ABBR" : []}}
+ռխֆսհ~{"structure":["ռխֆսհ"],"tags":{"ABBR":[]},"family":"","meaning":"Ռուսաստանի Խորհրդային Ֆեդերատիվ Սոցիալիստական Հանրապետություն"}
+ռկհ~{"structure" : ["ռկհ"], "tags" : {"ABBR" : []}}
+ռնթ~{"structure" : ["ՌՆԹ"], "tags" : {"ABBR" : []}}
+ռոման~{"structure" : ["ռոման"], "tags" : {"ABBR" : []}, "meaning" : "ռոմանական"}
+ռում~{"structure" : ["ռում"], "tags" : {"ABBR" : []}}
+ռուշ~{"structure" : ["ռուշ"], "tags" : {"ABBR" : []}}
+ռուս~{"structure" : ["ռուս"], "tags" : {"ABBR" : []}}
+ռսդբ~{"structure" : ["ՌՍԴԲ"], "tags" : {"ABBR" : []}}
+ռսդբկ~{"structure" : ["ՌՍԴբԿ"], "tags" : {"ABBR" : []}}
+ռսդբպ~{"structure" : ["ՌՍԴԲՊ"], "tags" : {"ABBR" : []}}
+ռսսհ~{"structure" : ["ՌՍՍՀ"], "tags" : {"ABBR" : []}}
+ռսֆսհ~{"structure" : ["ՌՍՖՍՀ"], "tags" : {"ABBR" : []}}
+սա~{"structure" : ["սա"], "tags" : {"ABBR" : []}}
+սան~{"structure" : ["սան"], "tags" : {"ABBR" : []}}
+սբ~{"structure" : ["սբ"], "tags" : {"ABBR" : []}}
+սբբ~{"structure" : ["սԲԲ"], "tags" : {"ABBR" : []}}
+սգ~{"structure" : ["ՍԳ"], "tags" : {"ABBR" : []}}
+սգա~{"structure" : ["ՍԳԱ"], "tags" : {"ABBR" : []}}
+սե~{"structure" : ["Սե"], "tags" : {"ABBR" : []}}
+սեատօ~{"structure" : ["ՍԵԱՏՕ"], "tags" : {"ABBR" : []}}
+սեմ~{"structure" : ["սեմ"], "tags" : {"ABBR" : []}, "meaning" : "սեմական"}
+սեպտ~{"structure" : ["սեպտ"], "tags" : {"ABBR" : []}}
+սի~{"structure" : ["ՍԻ"], "tags" : {"ABBR" : []}}
+սիբ~{"structure" : ["սիբ"], "tags" : {"ABBR" : []}}
+սիմ~{"structure" : ["սիմ"], "tags" : {"ABBR" : []}}
+սլավ~{"structure" : ["սլավ"], "tags" : {"ABBR" : []}}
+սխ~{"structure" : ["Սխ"], "tags" : {"ABBR" : []}}
+սկանդ~{"structure" : ["սկանդ"], "tags" : {"ABBR" : []}}
+սկզ~{"structure":["սկզ"],"tags":{"ABBR":[]},"family":"","meaning":"սկիզբ` նախադասության կամ ժապավենի սկզբի նշան"}
+սհ~{"structure" : ["ՍՀ"], "tags" : {"ABBR" : []}}
+սմ~{"structure" : ["սմ"], "tags" : {"ABBR" : []}}
+սմկկ~{"structure" : ["ՍՄԿԿ"], "tags" : {"ABBR" : []}}
+սնդ~{"structure" : ["սնդ"], "tags" : {"ABBR" : []}}
+սպբ~{"structure" : ["ՍՊԲ"], "tags" : {"ABBR" : []}}
+սպզ~{"structure" : ["սպզ"], "tags" : {"ABBR" : []}}
+սպը~{"structure" : ["սպը"], "tags" : {"ABBR" : []}, "meaning" : "Սահմանափակպատասխանատվությամբընկերություն"}
+սպհ~{"structure" : ["սպհ"], "tags" : {"ABBR" : []}}
+սռ~{"structure" : ["Սռ"], "tags" : {"ABBR" : []}}
+սռխ~{"structure" : ["Սռխ"], "tags" : {"ABBR" : []}}
+սսհ~{"structure" : ["ՍՍՀ"], "tags" : {"ABBR" : []}}
+սսհմ~{"structure" : ["ՍՍՀՄ"], "tags" : {"ABBR" : []}}
+սսռ~{"structure" : ["ՍՍՌ"], "tags" : {"ABBR" : []}, "meaning" : "Սովետական Սոցիալիստական Ռեսպուբլիկա"}
+սստ~{"structure" : ["սստ"], "tags" : {"ABBR" : []}}
+ստեռ~{"structure" : ["ստեռ"], "tags" : {"ABBR" : []}}
+վա~{"structure" : ["վա"], "tags" : {"ABBR" : []}}
+վաղ~{"structure" : ["Վաղ"], "tags" : {"ABBR" : []}}
+վաստ~{"structure" : ["վաստ"], "tags" : {"ABBR" : []}}
+վբ~{"structure" : ["վբ"], "tags" : {"ABBR" : []}}
+վգիկ~{"structure":["վգիկ"],"tags":{"ABBR":[]},"family":"","meaning":"Всероссийский государственный институт кинематографии"}
+վդհ~{"structure" : ["ՎԴՀ"], "tags" : {"ABBR" : []}}
+վերամշկ~{"structure" : ["վերամշկ"], "tags" : {"ABBR" : []}}
+վնն~{"structure" : ["Վնն"], "tags" : {"ABBR" : []}}
+վնտ~{"structure" : ["Վնտ"], "tags" : {"ABBR" : []}}
+վսսհ~{"structure" : ["ՎՍՍՀ"], "tags" : {"ABBR" : []}}
+վտ~{"structure" : ["վտ"], "tags" : {"ABBR" : []}}
+վրաց~{"structure" : ["վրաց"], "tags" : {"ABBR" : []}}
+վրկ~{"structure" : ["վրկ"], "tags" : {"ABBR" : []}}
+վքպեդիա~{"structure" : ["ՎՔՊեդիա"], "tags" : {"ABBR" : []}}
+տաջ~{"structure" : ["տաջ"], "tags" : {"ABBR" : []}}
+տեխ~{"structure" : ["տեխ"], "tags" : {"ABBR" : []}}
+տլ~{"structure" : ["տլ"], "tags" : {"ABBR" : []}}
+տխ~{"structure" : ["Տխ"], "tags" : {"ABBR" : []}}
+տհզկ~{"structure":["տհզկ"],"tags":{"ABBR":[]},"family":"","meaning":"Տնտեսական համագործակցության և զարգացման կազմակերպություն"}
+տնտ~{"structure" : ["տնտ"], "tags" : {"ABBR" : []}}
+տտ~{"structure" : ["տտ"], "tags" : {"ABBR" : []}}
+տտտտ~{"structure" : ["ՏՏՏՏ"], "tags" : {"ABBR" : []}}
+տր~{"structure" : ["տր"], "tags" : {"ABBR" : []}, "meaning" : "տրական"}
+տփխ~{"structure" : ["ՏՓԽ"], "tags" : {"ABBR" : []}}
+րդ~{"structure" : ["րդ"], "tags" : {"ABBR" : []}}
+փետր~{"structure" : ["փետր"], "tags" : {"ABBR" : []}}
+փիլ~{"structure" : ["փիլ"], "tags" : {"ABBR" : []}}
+փխբ~{"structure" : ["փխբ"], "tags" : {"ABBR" : []}}
+փյունիկ~{"structure" : ["փյունիկ"], "tags" : {"ABBR" : []}}
+քակ~{"structure" : ["քակ"], "tags" : {"ABBR" : []}, "meaning" : "ՀՀքաղավիացիայիկոմիտեն"}
+քաղ~{"structure" : ["քաղ"], "tags" : {"ABBR" : []}}
+քաղլկեմ~{"structure":["քաղլկեմ"],"tags":{"ABBR":[]},"family":"","meaning":"քաղաքային ԼԿԵՄ"}
+քաղտնտ~{"structure" : ["քաղտնտ"], "tags" : {"ABBR" : []}}
+քեչ~{"structure" : ["քեչ"], "tags" : {"ABBR" : []}}
+քիմ~{"structure" : ["քիմ"], "tags" : {"ABBR" : []}}
+քմ~{"structure" : ["քմ"], "tags" : {"ABBR" : []}}
+քվանտաքիմ~{"structure" : ["քվանտաքիմ"], "tags" : {"ABBR" : []}}
+քտա~{"structure" : ["քտա"], "tags" : {"ABBR" : []}}
+օգոստ~{"structure" : ["օգոստ"], "tags" : {"ABBR" : []}}
+օհ~{"structure" : ["ՕՀ"], "tags" : {"ABBR" : []}, "meaning" : "օպերացիոն համակարգ"}
+օհմ~{"structure" : ["օհմ"], "tags" : {"ABBR" : []}}
+օմ~{"structure" : ["ՕՄ"], "tags" : {"ABBR" : []}, "meaning" : "ՕգտատերիՄիջերես"}
+օմօն~{"structure":["օմօն"],"tags":{"ABBR":[]},"family":"","meaning":"ռուս. Отряд милиции особого назначения"}
+օպեկ~{"structure":["օպեկ"],"tags":{"ABBR":[]},"family":"","meaning":"Organization of the Petroleum Exporting Countries"}
+օրգ~{"structure" : ["օրգ"], "tags" : {"ABBR" : []}}
+օօ~{"structure" : ["ՕՕ"], "tags" : {"ABBR" : []}}
+ֆբ~{"structure" : ["ՖԲ"], "tags" : {"ABBR" : []}}
+ֆիբա~{"structure":["ֆիբա"],"tags":{"ABBR":[]},"family":"","meaning":"Fédération Internationale de Basketball"}
+ֆիդե~{"structure":["ֆիդե"],"tags":{"ABBR":[]},"family":"","meaning":"Fédération Internationale des Échecs"}
+ֆիզմաթ~{"structure" : ["ֆիզմաթ"], "tags" : {"ABBR" : []}}
+ֆին~{"structure" : ["ֆին"], "tags" : {"ABBR" : []}}
+ֆիսա~{"structure" : ["ՖԻՍԱ"], "tags" : {"ABBR" : []}}
+ֆիֆա~{"structure":["ֆիֆա"],"tags":{"ABBR":[]},"family":"","meaning":"The Fédération Internationale de Football Association"}
+ֆհմս~{"structure":["ֆհմս"],"tags":{"ABBR":[]},"family":"","meaning":"Ֆինանսական հաշվետվությունների միջազգային ստանդարտներ"}
+ֆն~{"structure" : ["ֆն"], "tags" : {"ABBR" : []}}
+ֆր~{"structure" : ["ֆր"], "tags" : {"ABBR" : []}, "meaning" : "Ֆրանսիա"}
+ֆրանս~{"structure" : ["ֆրանս"], "tags" : {"ABBR" : []}, "meaning" : "ֆրանսերեն"}
+ևն~{"structure" : ["ևն"], "tags" : {"ABBR" : []}, "meaning" : "եւայլն(etc)"}

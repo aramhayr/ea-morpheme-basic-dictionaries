@@ -1,0 +1,2 @@
+ատ~{"structure" : ["ատ"], "tags" : {"NT.POX.MULT":[]}}
+ստ~{"structure" : ["ստ"], "tags" : {"NT.POX.NOUN":[], "NT.POX.ADJ":[], "NT.POX.MULT":[]}}

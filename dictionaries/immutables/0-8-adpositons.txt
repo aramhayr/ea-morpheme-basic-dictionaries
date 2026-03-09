@@ -1,0 +1,92 @@
+անկախ~{"structure" : ["անկախ"], "tags" : {"ADP": [], "ADJ": [], "ADV":[]}}
+անունից~{"structure" : ["անունից"], "tags" : {"POSP": [], "NOUN.A":[]}}
+անունով~{"structure" : ["անունով"], "tags" : {"ADP": [], "NOUN.C":[]}}
+անց~{"structure" : ["անց"], "tags" : {"POSP": [], "ADV":[]}}
+անցած~{"structure" : ["անցած"], "tags" : {"POSP": [], "RSLT":[]}}
+առանց~{"structure" : ["առանց"], "tags" : {"PREP": [], "ADV":[]}}
+առաջ~{"structure" : ["առաջ"], "tags" : {"POSP": [], "ADV":[]}}
+առընթեր~{"structure" : ["առընթեր"], "tags" : {"POSP": [], "ADV":[]}}
+առթիվ~{"structure" : ["առթիվ"], "tags" : {"POSP": [], "ADV":[]}}
+առջև~{"structure" : ["առջև"], "tags" : {"POSP": [], "NOUN":[]}}
+բացի~{"structure" : ["բացի"], "tags" : {"PREP": [], "ADV":[]}}
+գծով~{"structure" : ["գծով"], "tags" : {"ADP": [], "NOUN.C":[]}}
+դեմ~{"structure" : ["դեմ"], "tags" : {"POSP": [], "ADV":[]}}
+դեպի~{"structure" : ["դեպի"], "tags" : {"PREP": [], "ADV":[]}}
+դեպքում~{"structure" : ["դեպքում"], "tags" : {"POSP": [], "NOUN.L.OCSE":[]}}
+դիմաց~{"structure" : ["դիմաց"], "tags" : {"POSP": [], "ADV":[]}}
+դուրս~{"structure" : ["դուրս"], "tags" : {"ADP": [], "NOUN":[]}}
+զատ~{"structure" : ["զատ"], "tags" : {"POSP": [], "ADJ": [], "ADV":[]}}
+զուգընթաց~{"structure" : ["զուգընթաց"], "tags" : {"ADP": [], "ADJ": [], "ADV":[]}}
+ընդ~{"structure" : ["ընդ"], "tags" : {"ADP":[]}}
+ընդառաջ~{"structure" : ["ընդառաջ"], "tags" : {"ADP":[], "ADV":[]}}
+ընդդեմ~{"structure" : ["ընդդեմ"], "tags" : {"PREP": [], "ADV":[]}}
+ընթացքում~{"structure" : ["ընթացքում"], "tags" : {"ADP": [], "NOUN.L.OCSE":[]}}
+ըստ~{"structure" : ["ըստ"], "tags" : {"PREP": []}}
+ժամանակ~{"structure" : ["ժամանակ"], "tags" : {"ADP": [], "NOUN":[]}}
+ի~{"structure" : ["ի"], "tags" : {"PREP": []}, "lexeme" : 2}
+իբրև~{"structure" : ["իբրև"], "tags" : {"PREP": [], "ADV":[]}}
+կից~{"structure" : ["կից"], "tags" : {"ADP":[]}}
+կողմ~{"structure" : ["կողմ"], "tags" : {"ADP": [], "NOUN":[]}}
+կողմից~{"structure" : ["կողմից"], "tags" : {"ADP": [], "NOUN.A":[]}}
+հակառակ~{"structure" : ["հակառակ"], "tags" : {"PREP": [], "ADV":[]}}
+համաձայն~{"structure" : ["համաձայն"], "tags" : {"PREP": [], "ADV":[]}}
+համապատասխան~{"structure" : ["համապատասխան"], "tags" : {"ADP": [], "ADJ":[]}}
+համար~{"structure" : ["համար"], "tags" : {"POSP": [], "NOUN" : []}}
+համեմատ~{"structure" : ["համեմատ"], "tags" : {"POSP": [], "ADJ":[]}}
+հանդեպ~{"structure" : ["հանդեպ"], "tags" : {"POSP": [], "ADV":[]}}
+հանդերձ~{"structure" : ["հանդերձ"], "tags" : {"POSP": [], "ADV" : [], "STM.NOML" : []}}
+հանդիման~{"structure" : ["հանդիման"], "tags" : {"POSP": [], "ADV":[]}}
+հանձին~{"structure" : ["հանձին"], "tags" : {"PREP": [], "ADV":[]}}
+հանձինս~{"structure" : ["հանձինս"], "tags" : {"PREP": [], "ADV":[]}}
+հանուն~{"structure" : ["հանուն"], "tags" : {"PREP": [], "ADV":[]}}
+հավասար~{"structure" : ["հավասար"], "tags" : {"ADP":[]}}
+հեաև~{"structure" : ["հեաև"], "tags" : {"POSP": [], "NOUN" : [], "STM.DUAL" : []}}
+հեռու~{"structure" : ["հեռու"], "tags" : {"ADP":[]}}
+հետ~{"structure" : ["հետ"], "tags" : {"POSP": [], "ADV":[]}}
+հետեւ~{"structure" : ["հետեւ"], "tags" : {"POSP": [], "NOUN" : [], "STM.DUAL" : []}}
+հետեւանքով~{"structure" : ["հետեւանքով"], "tags" : {"ADP": [], "NOUN.C":[]}}
+հետո~{"structure" : ["հետո"], "tags" : {"POSP": [], "ADJ":[]}}
+հիման~{"structure" : ["հիման"], "tags" : {"POSP": []}, "lexeme" : 2}
+ձեռքով~{"structure" : ["ձեռքով"], "tags" : {"ADP":[]}}
+մասին~{"structure" : ["մասին"], "tags" : {"POSP": [], "ADV":[]}}
+մեկ~{"structure" : ["մեկ"], "tags" : {"ADP":[]}}
+մեջ~{"structure" : ["մեջ"], "tags" : {"POSP": [], "ADJ":[]}}
+մինչև~{"structure" : ["մինչև"], "tags" : {"PREP": [], "ADV":[]}}
+միջեւ~{"structure" : ["միջեւ"], "tags" : {"POSP" : []}}
+միջև~{"structure" : ["միջև"], "tags" : {"POSP": [], "ADV":[]}}
+միջոցին~{"structure" : ["միջոցին"], "tags" : {"POSP": [], "ADJ":[]}}
+միջոցով~{"structure" : ["միջոցով"], "tags" : {"ADP":[]}}
+մոտ~{"structure" : ["մոտ"], "tags" : {"POSP": [], "ADJ":[]}}
+նախքան~{"structure" : ["նախքան"], "tags" : {"PREP": [], "ADV":[]}}
+նայած~{"structure" : ["նայած"], "tags" : {"PREP": [], "ADJ":[]}}
+ներս~{"structure" : ["ներս"], "tags" : {"ADP": [], "NOUN":[]}}
+ներքև~{"structure" : ["ներքև"], "tags" : {"ADP":[], "NOUN":[]}}
+ներքո~{"structure" : ["ներքո"], "tags" : {"POSP": [], "ADV":[]}}
+նկատմամբ~{"structure" : ["նկատմամբ"], "tags" : {"POSP": [], "ADV":[]}}
+նման~{"structure" : ["նման"], "tags" : {"POSP": [], "ADJ":[]}}
+նպատակով~{"structure" : ["նպատակով"], "tags" : {"ADP": [], "NOUN.C":[]}}
+շնորհիվ~{"structure" : ["շնորհիվ"], "tags" : {"PREP": [], "ADV":[]}}
+շուրջ~{"structure" : ["շուրջ"], "tags" : {"POSP": [], "ADJ":[]}}
+որպես~{"structure" : ["որպես"], "tags" : {"PREP": [], "ADV":[]}}
+ուղղությամբ~{"structure" : ["ուղղությամբ"], "tags" : {"POSP": [], "NOUN.C":[]}}
+չափ~{"structure" : ["չափ"], "tags" : {"POSP": [], "NOUN":[]}}
+չհաշված~{"structure" : ["չհաշված"], "tags" : {"ADP":[], NEG.RSLT:[]}}
+չնայած~{"structure" : ["չնայած"], "tags" : {"PREP": [], NEG.RSLT:[]}}
+պատճառով~{"structure" : ["պատճառով"], "tags" : {"ADP": [], "NOUN.C":[]}}
+պես~{"structure" : ["պես"], "tags" : {"POSP": [], "ADV":[]}}
+սզբում~{"structure" : ["սզբում"], "tags" : {"ADP": [], "NOUN.L.OCSE":[]}}
+սկզբից~{"structure" : ["սկզբից"], "tags" : {"ADV": [], "NOUN.A":[], "PREP": []}, "lexeme" : 2}
+վասն~{"structure" : ["վասն"], "tags" : {"POSP" : []}}
+վար~{"structure" : ["վար"], "tags" : {"PREP": [], "ADV":[]}}
+վեր~{"structure" : ["վեր"], "tags" : {"PREP": [], "ADV":[]}}
+վերաբերմամբ~{"structure" : ["վերաբերմամբ"], "tags" : {"ADP": [], "NOUN.C":[]}}
+վերաբերյալ~{"structure" : ["վերաբերյալ"], "tags" : {"POSP": [], "ADJ":[]}}
+վերև~{"structure" : ["վերև"], "tags" : {"ADP":[], "NOUN":[]}}
+վերջում~{"structure" : ["վերջում"], "tags" : {"POSP": [], "ADV": [], "NOUN.N":[]}}
+վրա~{"structure" : ["վրա"], "tags" : {"POSP": [], "NOUN":[]}}
+տակ~{"structure" : ["տակ"], "tags" : {"POSP": [], "NOUN":[]}}
+տեղ~{"structure" : ["տեղ"], "tags" : {"POSP": [], "NOUN":[]}}
+տեղակ~{"structure" : ["տեղակ"], "tags" : {"POSP": []}}
+փոխանակ~{"structure" : ["փոխանակ"], "tags" : {"PREP": []}}
+փոխարեն~{"structure" : ["փոխարեն"], "tags" : {"POSP": []}}
+օրոք~{"structure" : ["օրոք"], "tags" : {"POSP": [], "ADV":[]}}

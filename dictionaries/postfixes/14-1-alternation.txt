@@ -1,0 +1,18 @@
+աբեր~{"structure" : ["աբ","եր"], "tags" : {"NT.POX.ADJ.ONML":[]}}
+ած~{"structure" : ["ած"], "tags" : {"POX.RSLT.ONML":[]}}
+ական~{"structure" : ["ա", "կ", "ա", "ն"], "tags" : {"POX.ADJ":[],"POX.NOML.ONML":[]}}
+այն~{"structure" : ["այ", "ն"], "family" : "ային", "tags" : {"NT.POX.ADJ.REL.ALT":[]}}
+ապատկ~{"structure" : ["ա", "պատկ"], "family" : "ապատիկ", "tags" : {"NT.POX.ADJ.ALT":[]}}
+ավար~{"structure" : ["ավար"], "family" : "ավարի", "tags" : {"POX.ADJ.ONML":[]}}
+արմ~{"structure" : ["արմ"], "family" : "արիմ", "tags" : {"NT.POX.ADJ.ALT":[]}}
+եմ~{"structure" : ["եմ"], "tags" : {"POX.ADJ.ONML":[]}}
+եցկ~{"structure" : ["եցկ"], "family" : "եցիկ", "tags" : {"NT.POX.ADJ.ONML":[]}}
+կ~{"structure" : ["կ"], "tags" : {"NT.POX.ADJ.ALT":[]}}
+երմ~{"structure" : ["երմ"], "family" : "երիմ", "tags" : {"NT.POX.ADJ.ALT":[]}}
+ն~{"structure" : ["ն"], "tags" : {"NT.POX.IMPF.OASP":[], "NT.POX.ADJ.ALT.ONML":[], "ISRT": []}}
+որդ~{"structure" : ["որ","դ"], "tags" : {"POX.NOML.ONML": [], "POX.DUAL":[]}}
+ութ~{"structure" : ["ութ"], "family" : "ույթ", "tags" : {"NT.POX.NOML.ALT":[]}}
+մ~{"structure" : ["մ"], "family" : "ում", "tags" : {"NT.POX.NOML.ALT":[]}}
+չ~{"structure" : ["չ"], "family" : "իչ", "tags" : {"NT.POX.NOML.ALT":[], "NT.POX.IMPF.OASP":[]}}
+ովսկ~{"structure" : ["ովսկ"], "tags" : {"POX.NOML":[]}}
+սկ~{"structure" : ["սկ"], "tags" : {"POX.NOML":[]}}

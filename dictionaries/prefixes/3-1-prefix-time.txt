@@ -1,0 +1,6 @@
+վաղ~{"structure" : ["վաղ"], "tags" : {"PRE.DTM.OTMP":[]}}
+վաղա~{"structure" : ["վաղ", "ա"], "tags" : {"PRE.DTM.OTMP":[]}}
+նոր~{"structure" : ["նոր"], "tags" : {"PRE.DTM.OTMP":[]}}
+նորա~{"structure" : ["նոր", "ա"], "tags" : {"PRE.DTM.OTMP":[]}}
+նախ~{"structure" : ["նախ"], "tags" : {"PRE.REL.OTMP": [], "STM":[]}}
+նախա~{"structure" : ["նախ", "ա"], "tags" : {"PRE.REL.OTMP":[]}}

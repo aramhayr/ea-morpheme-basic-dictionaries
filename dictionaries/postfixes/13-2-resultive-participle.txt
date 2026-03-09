@@ -1,0 +1,6 @@
+ած~{"structure" : ["ած"], "tags" : {"POX.ADJ":[], "POX.RSLT.OMOO":[]}}
+ված~{"structure" : ["վ","ած"], "tags" : {"POX.ADJ":[], "POX.RSTL.PV.OMOO":[]}}
+ացված~{"structure" : ["ա","ցվ","ած"], "tags" : {"POX.ADJ":[], "POX.RSLT.RFL.OMOO":[]}}
+ացրած~{"structure" : ["ա", "ց", "ր","ած"], "tags" : {"POX.ADJ":[], "POX.RSLT.CS.OMOO":[]}}
+եցված~{"structure" : ["ե","ցվ","ած"], "tags" : {"POX.ADJ":[], "POX.RSLT.RFL.OMOO":[]}}
+եցրած~{"structure" : ["ե","ց", "ր","ած"], "tags" : {"POX.ADJ":[], "POX.RSLT.CS.OMOO":[]}}

@@ -1,0 +1,1 @@
+կ~{"structure":[ "կ"],"tags":{"PRE.SBJ.OPRT":[{"p":14,"n":false, "m":true, "v":"SBJ"}]}}

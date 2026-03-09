@@ -1,0 +1,5 @@
+մեկն_ու_մեկը~{"structure" : ["մեկն_ու_մեկը"], "tags" : {"PRON.INDT" : []}}
+մի_քանի~{"structure" : ["մի_քանի"], "tags" : {"PRON.INDT" : []}}
+մի_քանիս~{"structure" : ["մի_քանիս"], "tags" : {"PRON.INDT" : []}}
+ոչ_ոք~{"structure" : ["ոչ_ոք"], "tags" : {"PRON.NEG" : []}}
+մանր_մունր~{"structure" : ["մանր_մունր"], "tags" : {"ADJ" : []}}

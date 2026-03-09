@@ -1,0 +1,14 @@
+ին~{"structure" : ["ի", "ն"], "tags" : {"POX.D.ONMC":[]}}
+ուն~{"structure" : ["ու","ն"], "tags" : {"POX.ADJ":[], "POX.D.ONMC":[]}}
+վան~{"structure" : ["վ","ա", "ն"], "tags" : {"POX.D.ONMC":[]}}
+ից~{"structure" : ["ից"], "tags" : {"POX.A.OCSE":[], "POX.A.ONMC":[]}}
+ոջ~{"structure" : ["ոջ"], "tags" : {"POX.G.ONMC":[]}}
+ով~{"structure" : ["ով"], "tags" : {"POX.C.ONMC":[]}}
+ուց~{"structure" : ["ուց"], "tags" : {"POX.A.ONMC":[]}}
+աույ~{"structure" : ["ա", "ու", "յ"], "tags" : {"POX.FAM.ONML":[]}, "meaning" : "this is to allow no «յ» in «աու» in Romanian FAM" }
+այ~{"structure" : ["ա","յ"], "tags" : {"POX.FAM.ONML":[]}, "meaning" : "this to process «իա» ending foreign words" }
+երի~{"structure" : ["եր","ի"], "tags" : {"POX.NOUN.G.PLU":[]}}
+երին~{"structure" : ["եր","ին"], "tags" : {"POX.NOUN.PLU.D":[]}}
+երից~{"structure" : ["եր","ից"], "tags" : {"POX.NOUN.A.PLU":[]}}
+երով~{"structure" : ["եր","ով"], "tags" : {"POX.NOUN.C.PLU":[]}}
+երում~{"structure" : ["եր", "ում"], "tags" : {"POX.NOUN.L.PLU":[]}}

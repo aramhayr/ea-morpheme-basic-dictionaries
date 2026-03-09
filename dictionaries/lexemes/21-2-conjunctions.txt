@@ -1,0 +1,9 @@
+կամ_թե~{"structure" : ["կամ_թե"], "tags" : {"DIST.CONJ":[]}}
+միայն_թե~{"structure" : ["միայն_թե"], "tags" : {"DIST.CONJ":[]}}
+հենց_որ~{"structure" : ["հենց_որ"], "tags" : {"CONJ":[]}}
+քանի_որ~{"structure" : ["քանի_որ"], "tags" : {"CONJ":[]}}
+ուստի_եւ~{"structure" : ["ուստի_եւ"], "tags" : {"CONJ":[]}}
+ուրեմն_եւ~{"structure" : ["ուրեմն_եւ"], "tags" : {"CONJ":[]}}
+եթե_ոչ~{"structure" : ["եթե_ոչ"], "tags" : {"CONJ":[]}}
+եթե_միայն~{"structure" : ["եթե_միայն"], "tags" : {"CONJ":[]}}
+համենայն_դեպս~{"structure" : ["համենայն_դեպս"], "tags" : {"CONJ":[]}}

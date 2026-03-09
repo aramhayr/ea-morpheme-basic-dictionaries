@@ -1,0 +1,3 @@
+ան~{"structure" : ["ա","ն"], "tags" : {"PRE.NEG.ONEG":[], "STM.IMP":[]}}
+հակ~{"structure" : ["հակ"], "tags" : {"PRE.NEG.ONEG":[]}}
+հակա~{"structure" : ["հակ", "ա"], "tags" : {"PRE.NEG.ONEG":[]}}

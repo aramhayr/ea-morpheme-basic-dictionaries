@@ -1,0 +1,10 @@
+ի_դեմս~{"structure" : ["ի_դեմս"], "tags" : {"PREP": []}}
+ի_վար~{"structure" : ["ի_վար"], "tags" : {"PREP": []}}
+ի_վեր~{"structure" : ["ի_վեր"], "tags" : {"PREP": []}}
+ի_փառս~{"structure" : ["ի_փառս"], "tags" : {"PREP": []}}
+ի_հեճուկս~{"structure" : ["ի_հեճուկս"], "tags" : {"PREP": []}}
+ի_հաշիվ~{"structure" : ["ի_հաշիվ"], "tags" : {"PREP": []}}
+հիման_վրա~{"structure" : ["հիման_վրա"], "tags" : {"PREP": []}}
+ի_պատիվ~{"structure" : ["ի_պատիվ"], "tags" : {"PREP": []}}
+ի_տրիտուր~{"structure" : ["ի_տրիտուր"], "tags" : {"PREP": []}}
+սկզբից_եւեթ~{"structure" : ["սկզբից_եւեթ"], "tags" : {"PREP": []}}

@@ -1,0 +1,34 @@
+սենսուալիգմ~{"structure" : ["սենսուալիգմ"], "tags" : {"NOUN" : []}}
+բաղկաց~{"structure" : ["բաղկաց"], "tags" : {"STM.PRFV" : [], "STM.NOML" : []}}
+խտաց~{"structure" : ["խտաց"], "tags" : {"STM.PRFV" : [], "STM.NOML" : []}}
+նախապաշար~{"structure" : ["նախապաշար"], "tags" : {"STM.NOML" : []}}
+ունեն~{"structure" : ["ունեն"], "tags" : {"STM.IMPF" : []}}
+ունեց~{"structure" : ["ունեց"], "tags" : {"STM.PRFV" : [], "STM.NOML" : []}}
+քննարկ~{"structure" : ["քննարկ"], "tags" : {"STM.DUAL" : [], "STM.NOML" : []}}
+արտապատկեր~{"structure" : ["արտապատկեր"], "tags" : {"STM.DUAL" : []}}
+անմիջապես~{"structure" : ["անմիջապես"], "tags" : {"ADV" : []}}
+պատկերաց~{"structure" : ["պատկերաց"], "tags" : {"STM.INDT" : []}}
+առարկայաց~{"structure" : ["առարկայաց"], "tags" : {"STM.INDT" : []}}
+անստուգելի~{"structure" : ["անստուգելի"], "tags" : {"ADJ" : []}}
+իրական~{"structure" : ["իրական"], "tags" : {"ADJ" : []}}
+անլուծելի~{"structure" : ["անլուծելի"], "tags" : {"ADJ" : []}}
+բարձրարտադրողական~{"structure" : ["բարձրարտադրողական"], "tags" : {"ADJ" : []}}
+փոխկապակց~{"structure" : ["փոխկապակց"], "tags" : {"STM.DUAL" : [], "STM.NOML" : []}}
+հարաբեր~{"structure" : ["հարաբեր"], "tags" : {"STM.DUAL" : [], "STM.NOML" : []}}
+ազդեց~{"structure" : ["ազդեց"], "tags" : {"STM.NOML" : []}}
+համապատասխանեց~{"structure" : ["համապատասխանեց"], "tags" : {"STM.INDT" : []}} 
+հետեւանք~{"structure" : ["հետեւանք"], "tags" : {"NOUN" : []}}
+հանրագիտարան~{"structure" : ["հանրագիտարան"], "tags" : {"NOUN" : []}}
+վերաբերմունք~{"structure" : ["վերաբերմունք"], "tags" : {"NOUN" : []}}
+ընդհատական~{"structure" : ["ընդհատական"], "tags" : {"ADJ" : []}, "meaning" : "added for lemmatization"}
+հիմ~{"structure" : ["հիմ"], "tags" : {"STM.NOML" : []}, "meaning" : "added to deal with hyphened words"}
+թեքույթ~{"structure" : ["թեքույթ"], "tags" : {"STM.NOML" : []}}
+զուգորդ~{"structure" : ["զուգորդ"], "tags" : {"STM.NOML" : []}}
+համապասասխան~{"structure" : ["համապասասխան"], "tags" : {"ADJ" : []}}
+նախադաս~{"structure" : ["նախադաս"], "tags" : {"STM.NOML" : []}}
+ընդգծող~{"structure" : ["ընդգծող"], "tags" : {"STM.NOML" : []}}
+վերաբեր~{"structure" : ["վերաբեր"], "tags" : {"STM.NOML" : []}}
+անմիանշանակ~{"structure" : ["անմիանշանակ"], "tags" : {"STM.NOML" : []}}
+ներկայացուց~{"structure" : ["ներկայացուց"], "tags" : {"STM.NOML" : []}}
+կապակցվելի~{"structure" : ["կապակցվելի"], "tags" : {"ADJ" : []}}
+արտադրյալ~{"structure" : ["արտադրյալ"], "tags" : {"NOUN" : []}}

@@ -1,0 +1,41 @@
+այլ~{"structure" : ["այլ"], "tags" : {"CONJ":[]}}
+այլեւ~{"structure" : ["այլեւ"], "tags" : {"CONJ":[]}}
+այլև~{"structure" : ["այլև"], "tags" : {"CONJ" : []}}
+այսինքն~{"structure" : ["այսինքն"], "tags" : {"CONJ":[]}}
+ապա~{"structure" : ["ապա"], "tags" : {"CONJ":[]}}
+բայց~{"structure" : ["բայց"], "tags" : {"CONJ":[]}}
+եթե~{"structure" : ["եթե"], "tags" : {"CONJ":[]}, "lexeme" : 2}
+եւ~{"structure" : ["եւ"], "tags" : {"CONJ":[]}}
+ինչպեսեւ~{"structure" : ["ինչպեսեւ"], "tags":{"CONJ":[]}}
+եվ~{"structure" : ["եվ"], "tags" : {"CONJ" : []}}
+էլ~{"structure" : ["էլ"], "tags" : {"CONJ":[]}}
+թե~{"structure" : ["թե"], "tags" : {"DIST.CONJ":[]}}
+թեեւ~{"structure" : ["թեեւ"], "tags" : {"CONJ":[]}}
+թեկուզ~{"structure" : ["թեկուզ"], "tags" : {"CONJ":[]}}
+թեպետ~{"structure" : ["թեպետ"], "tags" : {"CONJ":[]}}
+իսկեւիսկ~{"structure" : ["իսկեւիսկ"], "tags" : {"CONJ" : []}}
+կամ~{"structure" : ["կամ"], "tags" : {"CONJ":[]}, "lexeme" : 2}
+հենց~{"structure" : ["հենց"], "tags" : {"CONJ":[]}, "lexeme" : 2}
+մինչ~{"structure" : ["մինչ"], "tags" : {"CONJ":[]}}
+մինչեւ~{"structure" : ["մինչեւ"], "tags" : {"CONJ":[]}}
+մինչդեռ~{"structure" : ["մինչդեռ"], "tags" : {"CONJ":[]}}
+դեռ~{"structure" : ["դեռ"], "tags" : {"CONJ":[]}}
+նաեւ~{"structure" : ["նաեւ"], "tags" : {"CONJ":[]}}
+նաև~{"structure" : ["նաև"], "tags" : {"CONJ" : []}}
+ոչ~{"structure" : ["ոչ"], "tags" : {"DIST.CONJ":[]}, "lexeme" : 2}
+որ~{"structure" : ["որ"], "tags" : {"CONJ":[]}}
+որովհետեւ~{"structure" : ["որովհետեւ"], "tags" : {"CONJ":[]}}
+որովհետև~{"structure" : ["որովհետև"], "tags" : {"CONJ" : []}}
+որպեսզի~{"structure" : ["որպեսզի"], "tags" : {"CONJ":[]}}
+ու~{"structure" : ["ու"], "tags" : {"CONJ":[]}}
+ուրեմն~{"structure" : ["ուրեմն"], "tags" : {"CONJ":[]}, "lexeme" : 2}
+սակայն~{"structure" : ["սակայն"], "tags" : {"CONJ":[]}}
+քան~{"structure" : ["քան"], "tags" : {"PREP":[], "CONJ":[]}, "lexeme" : 2}
+քանզի~{"structure" : ["քանզի"], "tags" : {"CONJ" : []}}
+քանի~{"structure" : ["քանի"], "tags" : {"ADV":[], "CONJ":[]}, "lexeme" : 2}
+և~{"structure" : ["և"], "tags" : {"CONJ":[]}}
+միայն~{"structure" : ["միայն"], "tags" : {"DIST.CONJ":[]}, "lexeme" : 2}
+ուստի~{"structure" : ["ուստի"], "tags" : {"CONJ":[]}, "lexeme" : 2}
+ուստիեւ~{"structure" : ["ուստիեւ"], "tags" : {"CONJ" : []}}
+հապա~{"structure" : ["հապա"], "tags" : {"CONJ" : [], "ADV" : []}}
+նախևառաջ~{"structure" : ["նախևառաջ"], "tags":{"CONJ":[]}}

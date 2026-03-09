@@ -1,0 +1,6 @@
+ավոր~{"structure" : ["ա","վոր"], "tags" : {"POX.NOML": [], "POX.DUAL":[]}}
+եվոր~{"structure" : ["ե","վոր"], "tags" : {"POX.NOML": [], "POX.DUAL":[]}}
+վոր~{"structure" : ["վոր"],"tags" : {"POX.NOML": [], "POX.DUAL":[]}}
+ակալ~{"structure" : ["ա","կ","ալ"], "tags" : {"POX.DUAL": [], "POX.ADJ": [], "POX.NOUN":[]}}
+կալ~{"structure" : ["կ","ալ"], "tags" : {"POX.DUAL": [], "POX.ADJ": [], "POX.NOUN":[]}}
+արկ~{"structure" : ["արկ"], "tags" : {"POX.NOUN":[], "POX.DUAL":[]}}

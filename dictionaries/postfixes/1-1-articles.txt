@@ -1,0 +1,5 @@
+դ~{"structure" : ["դ"], "tags" : {"T.POX.PSSV.2.OPXT":[]}}
+ը~{"structure" : ["ը"], "tags" : {"T.POX.DTRM.OPXT":[]}}
+ն~{"structure" : ["ն"], "tags" : {"T.POX.DTRM.OPXT": []}}
+ս~{"structure" : ["ս"], "tags" : {"T.POX.PSSV.1.OPXT":[]}}
+իս~{"structure" : ["ի", "ս"], "tags" : {"POX.SYN.OMOO": [], "POX.G.PSSV.1.OMOO":[], "POX.D.PSSV.1.OMOO":[]}, "meaning" : "Moved from 7-1-participle-mood to prevent shadowing by «ս». Added D.PSSV.1"}

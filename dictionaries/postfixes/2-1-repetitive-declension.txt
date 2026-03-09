@@ -1,0 +1,67 @@
+ինի~{"structure" : ["ին", "ի"], "tags" : {"POX.D.G.OCSE":[]}}
+ինին~{"structure" : ["ին", "ի", "ն"], "tags" : {"POX.D.D.OCSE":[]}, "meaning" : "['ի','ն'] separation to accomodate words like Fellini" }
+ինինի~{"structure" : ["ին", "ի", "ն", "ի"], "tags" : {"POX.D.D.G.OCSE":[]}}
+ինինին~{"structure" : ["ին", "ի", "ն", "ի", "ն"], "tags" : {"POX.D.D.D.OCSE":[]}}
+ինինից~{"structure" : ["ին", "ի", "ն", "ից"], "tags" : {"POX.D.D.A.OCSE":[]}}
+ինինով~{"structure" : ["ին", "ի", "ն", "ով"], "tags" : {"POX.D.D.C.OCSE":[]}}
+ինինում~{"structure" : ["ին", "ի", "ն", "ում"], "tags" : {"POX.D.D.L.OCSE":[]}}
+ինից~{"structure" : ["ին", "ից"], "tags" : {"POX.D.A.OCSE":[]}}
+իններ~{"structure" : ["ին", "ներ"], "tags" : {"POX.D.PLU.N":[]}}
+ինների~{"structure" : ["ին", "ներ", "ի"], "tags" : {"POX.D.PLU.G.OCSE":[]}}
+իններին~{"structure" : ["ին", "ներ", "ին"], "tags" : {"POX.D.PLU.D.OCSE":[]}}
+իններինի~{"structure" : ["ին", "ներ", "ին", "ի"], "tags" : {"POX.D.PLU.D.G.OCSE":[]}}
+իններինին~{"structure" : ["ին", "ներ", "ին", "ին"], "tags" : {"POX.D.PLU.D.D.OCSE":[]}}
+իններինից~{"structure" : ["ին", "ներ", "ին", "ից"], "tags" : {"POX.D.PLU.D.A.OCSE":[]}}
+իններինով~{"structure" : ["ին", "ներ", "ին", "ով"], "tags" : {"POX.D.PLU.D.C.OCSE":[]}}
+իններինում~{"structure" : ["ին", "ներ", "ին", "ում"], "tags" : {"POX.D.PLU.D.L.OCSE":[]}}
+իններից~{"structure" : ["ին", "ներ", "ից"], "tags" : {"POX.D.PLU.A.OCSE":[]}}
+իններով~{"structure" : ["ին", "ներ", "ով"], "tags" : {"POX.D.PLU.C.OCSE":[]}}
+իններում~{"structure" : ["ին", "ներ", "ում"], "tags" : {"POX.D.PLU.L.OCSE":[]}}
+ինով~{"structure" : ["ին", "ով"], "tags" : {"POX.D.C.OCSE":[]}}
+ինում~{"structure" : ["ին", "ում"], "tags" : {"POX.D.L.OCSE":[]}}
+իցի~{"structure" : ["ից", "ի"], "tags" : {"POX.A.G.OCSE":[]}}
+իցին~{"structure" : ["ից", "ին"], "tags" : {"POX.A.D.N":[]}}
+իցինին~{"structure" : ["ից", "ին", "ին"], "tags" : {"POX.A.D.D.OCSE":[]}}
+իցինից~{"structure" : ["ից", "ին", "ից"], "tags" : {"POX.A.D.A.OCSE":[]}}
+իցինով~{"structure" : ["ից", "ին", "ով"], "tags" : {"POX.A.D.C.OCSE":[]}}
+իցինում~{"structure" : ["ից", "ին", "ում"], "tags" : {"POX.A.D.L.OCSE":[]}}
+իցից~{"structure" : ["ից", "ից"], "tags" : {"POX.A.A.OCSE":[]}}
+իցներ~{"structure" : ["ից", "ներ"], "tags" : {"POX.A.PLU.N":[]}}
+իցների~{"structure" : ["ից", "ներ", "ի"], "tags" : {"POX.A.PLU.G.OCSE":[]}}
+իցներին~{"structure" : ["ից", "ներ", "ին"], "tags" : {"POX.A.PLU.D.OCSE":[]}}
+իցներինի~{"structure" : ["ից", "ներ", "ին", "ի"], "tags" : {"POX.A.PLU.D.G.OCSE":[]}}
+իցներինին~{"structure" : ["ից", "ներ", "ին", "ի", "ն"], "tags" : {"POX.A.PLU.D.D.OCSE":[]}}
+իցներինից~{"structure" : ["ից", "ներ", "ին", "ից"], "tags" : {"POX.C.PLU.D.A.OCSE":[]}}
+իցներինով~{"structure" : ["ից", "ներ", "ին", "ով"], "tags" : {"POX.A.PLU.D.C.OCSE":[]}}
+իցներինում~{"structure" : ["ից", "ներ", "ին", "ում"], "tags" : {"POX.A.PLU.D.L.OCSE":[]}}
+իցներից~{"structure" : ["ից", "ներ", "ից"], "tags" : {"POX.A.PLU.A.OCSE":[]}}
+իցներն~{"structure" : ["ից", "ներ", "ն"], "tags" : {"POX.A.PLU.N":[]}}
+իցներով~{"structure" : ["ից", "ներ", "ով"], "tags" : {"POX.A.PLU.C.OCSE":[]}}
+իցներում~{"structure" : ["ից", "ներ", "ում"], "tags" : {"POX.A.PLU.L.OCSE":[]}}
+իցով~{"structure" : ["ից", "ով"], "tags" : {"POX.A.C.OCSE":[]}}
+իցում~{"structure" : ["ից", "ում"], "tags" : {"POX.A.L.OCSE":[]}}
+ովի~{"structure" : ["ով", "ի"], "tags" : {"POX.C.G.OCSE":[]}}
+ովիդ~{"structure" : ["ով", "ի", "դ"], "tags" : {"POX.C.D.PSSV.2.OCSE":[]}}
+ովիս~{"structure" : ["ով", "ի", "ս"], "tags" : {"POX.C.D.PSSV.1.OCSE":[]}}
+ովին~{"structure" : ["ով", "ին"], "tags" : {"POX.C.N":[], "POX.C.D.OCSE":[]}}
+ովինի~{"structure" : ["ով", "ին", "ի"], "tags" : {"POX.C.D.G.OCSE":[]}}
+ովինին~{"structure" : ["ով", "ին", "ին"], "tags" : {"POX.C.D.D.OCSE":[]}}
+ովինից~{"structure" : ["ով", "ին", "ից"], "tags" : {"POX.C.D.A.OCSE":[]}}
+ովինով~{"structure" : ["ով", "ին", "ով"], "tags" : {"POX.C.D.C.OCSE":[]}}
+ովինում~{"structure" : ["ով", "ին", "ում"], "tags" : {"POX.C.D.L.OCSE":[]}}
+ովից~{"structure" : ["ով", "ից"], "tags" : {"POX.C.A.OCSE":[]}}
+ովն~{"structure" : ["ով", "ն"], "tags" : {"POX.C.N":[]}}
+ովներ~{"structure" : ["ով", "ներ"], "tags" : {"POX.C.PLU.N":[]}}
+ովներին~{"structure" : ["ով", "ներ", "ին"], "tags" : {"POX.C.PLU.D.OCSE":[]}}
+ովներինի~{"structure" : ["ով", "ներ", "ին", "ի"], "tags" : {"POX.C.PLU.D.G.OCSE":[]}}
+ովներինին~{"structure" : ["ով", "ներ", "ին", "ի", "ն"], "tags" : {"POX.C.PLU.D.D.OCSE":[]}}
+ովներինից~{"structure" : ["ով", "ներ", "ին", "ից"], "tags" : {"POX.C.PLU.D.A.OCSE":[]}}
+ովներինով~{"structure" : ["ով", "ներ", "ին", "ով"], "tags" : {"POX.C.PLU.D.C.OCSE":[]}}
+ովներինում~{"structure" : ["ով", "ներ", "ին", "ում"], "tags" : {"POX.C.PLU.D.L.OCSE":[]}}
+ովներից~{"structure" : ["ով", "ներ", "ից"], "tags" : {"POX.C.PLU.A.OCSE":[]}}
+ովներով~{"structure" : ["ով", "ներ", "ով"], "tags" : {"POX.C.PLU.C.OCSE":[]}}
+ովներում~{"structure" : ["ով", "ներ", "ում"], "tags" : {"POX.C.PLU.L.OCSE":[]}}
+ովով~{"structure" : ["ով", "ով"], "tags" : {"POX.C.C.OCSE":[]}}
+ովում~{"structure" : ["ով", "ում"], "tags" : {"POX.C.L.OCSE":[]}}
+ունցից~{"structure" : ["ունց", "ից"], "tags" : {"POX.A.PLU":[]}}
+ունցով~{"structure" : ["ունց", "ով"], "tags" : {"POX.C.PLU":[]}}

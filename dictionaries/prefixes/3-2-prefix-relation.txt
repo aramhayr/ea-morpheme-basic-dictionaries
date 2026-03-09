@@ -1,0 +1,32 @@
+առաջ~{"structure" : ["առաջ"], "tags" : {"PRE.REL.ORLT":[]}}
+առաջա~{"structure" : ["առաջ", "ա"], "tags" : {"PRE.REL.ORLT":[]}}
+վեր~{"structure" : ["վեր"], "tags" : {"PRE.REL.ORLT":[], "STM.INDT" : []}}
+վերա~{"structure" : ["վեր", "ա"], "tags" : {"PRE.REL.ORLT":[]}}
+վերո~{"structure" : ["վերո"], "tags" : {"PRE.REL.ORLT":[]}}
+գեր~{"structure" : ["գեր"], "tags" : {"PRE.REL.ORLT": [], "STM":[]}}
+գերա~{"structure" : ["գեր", "ա"], "tags" : {"PRE.REL.ORLT": [], "STM":[]}}
+անդր~{"structure" : ["անդր"], "tags" : {"PRE.REL.ORLT":[]}}
+անդրա~{"structure" : ["անդր", "ա"], "tags" : {"PRE.REL.ORLT":[]}}
+ստոր~{"structure" : ["ստոր"], "tags" : {"PRE.REL.ORLT": [], "STM":[]}}
+ստորա~{"structure" : ["ստոր", "ա"], "tags" : {"PRE.REL.ORLT":[]}}
+ենթ~{"structure" : ["ենթ"], "tags" : {"PRE.REL.ORLT": [], "STM":[]}}
+ենթա~{"structure" : ["ենթ", "ա"], "tags" : {"PRE.REL.ORLT":[]}}
+փոխ~{"structure" : ["փոխ"], "tags" : {"PRE.REL.ORLT": [], "STM":[]}}
+փոխա~{"structure" : ["փոխ", "ա"], "tags" : {"PRE.REL.ORLT":[]}}
+բաղ~{"structure" : ["բաղ"], "tags" : {"PRE.REL.ORLT":[]}}
+բաղա~{"structure" : ["բաղ", "ա"], "tags" : {"PRE.REL.ORLT":[]}}
+համ~{"structure" : ["համ"], "tags" : {"PRE.REL.ORLT": [], "STM":[]}}
+ընդ~{"structure" : ["ընդ"], "tags" : {"PRE.REL.ORLT": [], "STM":[]}}
+համա~{"structure" : ["համ", "ա"], "tags" : {"PRE.REL.ORLT":[]}}
+բազմա~{"structure" : ["բազմ", "ա"], "tags" : {"PRE.NOML" : []}}
+բազմ~{"structure" : ["բազմ"], "tags" : {"PRE.NOML" : []}}
+մեծա~{"structure" : ["մեծ","ա"], "tags" : {"PRE.ADJ" : []}}
+միջ~{"structure" : ["միջ"], "tags" : {"PRE.ADJ" : []}}
+միջա~{"structure" : ["միջ", "ա"], "tags" : {"PRE.ADJ" : []}}
+վերջ~{"structure" : ["վերջ"], "tags" : {"PRE.NOML" : []}}
+վերջա~{"structure" : ["վերջ", "ա"], "tags" : {"PRE.NOML" : []}}
+նույնա~{"structure" : ["նույն", "ա"], "tags" : {"PRE.ADJ" : []}}
+նույն~{"structure" : ["նույն"], "tags" : {"PRE.ADJ" : []}}
+բարե~{"structure" : ["բարե"], "tags" : {"PRE.NOML" : []}}
+հանրա~{"structure" : ["հանր","ա"], "tags" : {"PRE.NOML" : []}}
+հանր~{"structure" : ["հանր"], "tags" : {"PRE.NOML" : []}}

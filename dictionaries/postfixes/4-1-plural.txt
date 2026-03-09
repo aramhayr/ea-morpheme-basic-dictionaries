@@ -1,0 +1,15 @@
+երք~{"structure" : ["երք"], "tags" : {"POX.NOUN.PLU":[]}}
+ներ~{"structure" : ["ն", "եր"], "tags" : {"POX.NOUN.PLU":[]}}
+այիններ~{"structure" : ["ային", "ներ"], "tags" : {"POX.ADJ.PLU":[]}}
+ների~{"structure" : ["ն", "եր","ի"], "tags" : {"POX.NOUN.G.PLU":[]}}
+ներին~{"structure" : ["ն", "եր","ին"], "tags" : {"POX.NOUN.PLU.D":[]}}
+ներից~{"structure" : ["ն", "եր","ից"], "tags" : {"POX.NOUN.A.PLU":[]}}
+ներով~{"structure" : ["ն", "եր","ով"], "tags" : {"POX.NOUN.C.PLU":[]}}
+ներում~{"structure" : ["ն", "եր", "ում"], "tags" : {"POX.NOUN.L.PLU":[]}}
+ենք~{"structure" : ["ենք"], "tags" : {"POX.NOUN.PLU":[], "POX.SBJ.FUT.1.PLU":[]}}
+եր~{"structure" : ["եր"], "tags" : {"POX.NOUN.PLU":[], "POX.SBJ.PST.3":[]}}
+այինների~{"structure" : ["ային", "ներ", "ի"], "family" : "ային", "tags" : {"POX.ADJ.G.PLU":[]}}
+այիններին~{"structure" : ["ային", "ներ", "ին"], "family" : "ային", "tags" : {"POX.ADJ.PLU.D":[]}}
+այիններից~{"structure" : ["ային", "ներ", "ից"], "family" : "ային", "tags" : {"POX.ADJ.A.PLU":[]}}
+այիններով~{"structure" : ["ային", "ներ", "ով"], "family" : "ային", "tags" : {"POX.ADJ.C.PLU":[]}}
+այիններում~{"structure" : ["ային", "ներ", "ում"], "family" : "ային", "tags" : {"POX.ADJ.L.PLU":[]}}

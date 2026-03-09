@@ -1,0 +1,13 @@
+ամեն~{"structure" : ["ամեն"], "tags" : {"PRE.OPRT":[]}}
+ամենա~{"structure" : ["ամենա"], "tags" : {"PRE.OPRT":[]}}
+կիսա~{"structure" : ["կիսա"], "tags" : {"PRE.OPRT":[]}}
+կիսան~{"structure" : ["կիս", "ան"], "tags" : {"PRE.OPRT":[]}}
+ամենաան~{"structure" : ["ամենա", "ան"], "tags" : {"PRE.OPRT":[]}}
+մերձ~{"structure" : ["մերձ"], "tags" : {"PRE.OPRT" : []}}
+մերձա~{"structure" : ["մերձա"], "tags" : {"PRE.OPRT" : []}}
+միա~{"structure" : ["մի","ա"], "tags" : {"PRE.OPRT" : []}}
+մի~{"structure" : ["մի"], "tags" : {"PRE.OPRT" : []}}
+միկրո~{"structure" : ["միկրո"], "tags" : {"PRE.OPRT" : []}}
+ռադիո~{"structure" : ["ռադիո"], "tags" : {"PRE.NOML.OPRT" : []}}
+քվազի~{"structure" : ["քվազի"], "tags" : {"PRE.NOML.OPRT" : []}}
+փսեւդո~{"structure" : ["փսեւդո"], "tags" : {"PRE.NOML.OPRT" : []}}

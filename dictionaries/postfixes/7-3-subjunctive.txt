@@ -1,0 +1,29 @@
+ամ~{"structure" : ["ամ"], "tags" : {"POX.SBJ.FUT.1.OMOO":[]}}
+այի~{"structure" : ["ա", "յ", "ի"], "tags" : {"POX.SBJ.PST.1.OMOO":[], "POX.G":[]}}
+ային~{"structure" : ["ա", "յ", "ի", "ն"], "tags" : {"POX.SBJ.PST.3.PLU.OMOO": [], "POX.ADJ.REL":[]}}
+այինք~{"structure" : ["այինք"], "tags" : {"POX.SBJ.PST.1.PLU.OMOO":[]}}
+այիր~{"structure" : ["ա","յ","իր"], "tags" : {"POX.SBJ.PST.2.OMOO":[]}}
+յան~{"structure" : ["յ","ա","ն"], "tags" : {"POX.ADJ":[]}, "meaning" : "-ան shadows -յան"}
+արան~{"structure" : ["ար","ա","ն"], "tags" : {"POX.NOUN":[]}, "meaning" : "-ան shadows"}
+ան~{"structure" : ["ա","ն"], "tags" : {"POX.IMPF.HA.OASP":[], "STM.IMPF":[], "POX.ADJ": [], "POX.NOUN.DA.N": [], "POX.NOUN.DA.G":[], "POX.SBJ.FUT.3.PLU":[], "POX.PTE.3.PLU":[]}}
+անք~{"structure" : ["ան", "ք"], "tags" : {"T.POX.HA.SBJ.FUT.1.PLU.OMOO":[], "T.POX.HA.PTE.1.PLU.OMOO":[], "T.POX.COLL":[{"p":0,"n":false,"m":true,"v":"ANIM"}], "POX.NOUN":[{"p":0,"n":true,"m":true,"v":"ANIM"}]}}
+աս~{"structure" : ["ա", "ս"], "tags" : {"POX.SBJ.FUT.2.OMOO":[]}}
+ար~{"structure" : ["ար"], "tags" : {"POX.SBJ.PST.3.OMOO":[]}}
+աք~{"structure" : ["ա", "ք"], "tags" : {"POX.SBJ.FUT.2.PLU.OMOO":[], "POX.PTE.2.PLU.OMOO":[]}}
+եի~{"structure" : ["ե", "ի"], "tags" : {"POX.SBJ.PST.1.OMOO":[]}}
+եին~{"structure" : ["ե", "ի", "ն"], "tags" : {"POX.SBJ.PST.3.PLU.OMOO":[]}}
+եինք~{"structure" : ["եինք"], "tags" : {"POX.SBJ.PST.1.PLU.OMOO":[]}}
+եիր~{"structure" : ["եիր"], "tags" : {"POX.SBJ.PST.2.OMOO":[]}}
+եիք~{"structure" : ["եիք"], "tags" : {"POX.SBJ.PST.2.PLU.OMOO":[]}}
+եմ~{"structure" : ["եմ"], "tags" : {"POX.SBJ.FUT.1.OMOO":[]}}
+են~{"structure" : ["ե", "ն"], "tags" : {"POX.SBJ.FUT.3.PLU.OMOO": [], "POX.ADV":[]}}
+ավորեն~{"structure" : ["ավոր", "ե", "ն"], "tags" : {"POX.SBJ.FUT.3.PLU.OMOO": []}}
+ենք~{"structure" : ["ենք"], "tags" : {"POX.NOUN.PLU.OMOO": [], "POX.SBJ.FUT.1.PLU.OMOO":[]}}
+ես~{"structure" : ["ե", "ս"], "tags" : {"POX.SBJ.FUT.2.OMOO":[]}}
+եր~{"structure" : ["եր"], "tags" : {"POX.NOUN.PLU.OMOO": [], "POX.SBJ.PST.3.OMOO":[]}}
+երեն~{"structure" : ["եր", "ե", "ն"], "tags" : {"POX.SBJ.FUT.3.PLU.OMOO": [], "POX.ADV":[{"p":0, "n": true, "m" : true, "v":"POX.NOUN"}]}}
+եք~{"structure" : ["ե", "ք"], "tags" : {"POX.SBJ.FUT.2.PLU.OMOO":[]}}
+եղեն~{"structure" : ["եղեն"], "tags" : {"POX.NOUN":[]}, "meaning" : "-են shadows"}
+արեն~{"structure" : ["ար", "ե", "ն"], "tags" : {"POX.ADV":[]}, "meaning" : "-են shadows"}
+երեն~{"structure" : ["եր", "ե", "ն"], "tags" : {"POX.SBJ.FUT.3.PLU": [], "POX.ADV":[{"p":0, "n": true, "m" : true, "v":"POX.NOUN"}]}, "meaning" : "-են shadows"}
+որեն~{"structure" : ["որ", "ե", "ն"], "tags" : {"POX.ADV":[]}, "meaning" : "-են shadows"}

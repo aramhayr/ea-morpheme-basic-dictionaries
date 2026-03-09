@@ -1,0 +1,9 @@
+էլ~{"structure" : ["էլ"], "tags" : {"PRT.EVAL":[]}}
+մի~{"structure" : ["մի"], "tags" : {"MOD.VLTN":[],"PRT.PROH":[], "PRT.SBJ":[]}}
+որ~{"structure" : ["որ"], "tags" : {"PRT.DUB":[]}}
+չպիտի~{"structure" : ["չպիտի"], "tags" : {"PRT.NEG.OBL":[]}}
+պետք~{"structure" : ["պետք"], "tags" : {"PRT.OBL":[]}}
+պիտի~{"structure" : ["պիտի"], "tags" : {"PRT.OBL":[]}}
+վեր~{"structure" : ["վեր"], "tags" : {"PRT.DIR":[]}}
+գիտե~{"structure" : ["գիտե"], "tags" : {"PRT.INTR" : []}}
+սեն~{"structure" : ["սեն"], "tags" : {"PRT.DET" : []}}

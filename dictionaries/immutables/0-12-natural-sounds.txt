@@ -1,0 +1,11 @@
+ծուղրուղու~{"structure" : ["ծուղրուղու"], "tags" : {"NAT" : []}}
+կեցցե~{"structure" : ["կեցցե"], "tags" : {"INTJ" : []}}
+կեցցես~{"structure" : ["կեցցես"], "tags" : {"INTJ" : []}}
+հաֆ~{"structure" : ["հաֆ"], "tags" : {"NAT" : []}}
+հեյ~{"structure" : ["հեյ"], "tags" : {"INTJ" : []}}
+ուխայ~{"structure" : ["ուխայ"], "tags" : {"INTJ" : []}}
+ջան~{"structure" : ["ջան"], "tags" : {"INTJ" : []}}
+վայ~{"structure" : ["վայ"], "tags" : {"INTJ" : []}}
+վույ~{"structure" : ["վույ"], "tags" : {"INTJ" : []}}
+օխ~{"structure" : ["օխ"], "tags" : {"INTJ" : []}}
+հույ~{"structure" : ["հույ"], "tags" : {"INTJ" : []}}

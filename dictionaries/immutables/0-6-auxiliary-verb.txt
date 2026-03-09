@@ -1,0 +1,37 @@
+եմ~{"structure" : ["եմ"], "tags" : {"AUX.PRS.1":[]}}
+են~{"structure" : ["են"], "tags" : {"AUX.PRS.3":[]}}
+ես~{"structure" : ["ես"], "tags" : {"AUX.PRS.2":[], "PRON.PSNL.1":[]}}
+ենք~{"structure" : ["ենք"], "tags" : {"AUX.PRS.PLU.1":[]}}
+եք~{"structure" : ["եք"], "tags" : {"AUX.PRS.PLU.2":[]}}
+է~{"structure" : ["է"], "tags" : {"AUX.PRS.3":[]}}
+էի~{"structure" : ["էի"], "tags" : {"AUX.PST.1":[]}}
+էին~{"structure" : ["էին"], "tags" : {"AUX.PST.PLU.3":[]}}
+էինք~{"structure" : ["էինք"], "tags" : {"AUX.PST.PLU.1":[]}}
+էիր~{"structure" : ["էիր"], "tags" : {"AUX.PST.3":[]}}
+էիք~{"structure" : ["էիք"], "tags" : {"AUX.PST.PLU.2":[]}}
+էր~{"structure" : ["էր"], "tags" : {"AUX.PST.3":[]}}
+չեմ~{"structure" : ["չեմ"], "tags" : {"NEG.AUX.PRS.1":[]}}
+չեն~{"structure" : ["չեն"], "tags" : {"NEG.AUX.PRS.PLU.3":[]}}
+չենք~{"structure" : ["չենք"], "tags" : {"NEG.AUX.PRS.PLU.1":[]}}
+չես~{"structure" : ["չես"], "tags" : {"NEG.AUX.PRS.2":[]}}
+չեք~{"structure" : ["չեք"], "tags" : {"NEG.AUX.PRS.PLU.2":[]}}
+չէի~{"structure" : ["չէի"], "tags" : {"NEG.AUX.PST.1":[]}}
+չէին~{"structure" : ["չէին"], "tags" : {"NEG.AUX.PST.PLU.3":[]}}
+չէինք~{"structure" : ["չէինք"], "tags" : {"NEG.AUX.PST.PLU.1":[]}}
+չէիր~{"structure" : ["չէիր"], "tags" : {"NEG.AUX.PST.3":[]}}
+չէիք~{"structure" : ["չէիք"], "tags" : {"NEG.AUX.PST.PLU.2":[]}}
+չէր~{"structure" : ["չէր"], "tags" : {"NEG.AUX.PST.3":[]}}
+չէ~{"structure" : ["չէ"], "tags" : {"NEG.AUX.PRS.3":[]}}
+չի~{"structure" : ["չի"], "tags" : {"NEG.AUX.PRS.3":[]}}
+կամ~{"structure" : ["կամ"], "tags" : {"IMPF.PRS.1":[]}}
+կաս~{"structure" : ["կաս"], "tags" : {"IMPF.PRS.2":[]}}
+կա~{"structure" : ["կա"], "tags" : {"IMPF.PRS.3":[]}}
+կանք~{"structure" : ["կանք"], "tags" : {"IMPF.PRS.1.PLU":[]}}
+կաք~{"structure" : ["կաք"], "tags" : {"IMPF.PRS.2.PLU":[]}}
+կան~{"structure" : ["կան"], "tags" : {"IMPF.PRS.3.PLU":[]}}
+կայի~{"structure" : ["կայի"], "tags" : {"IMPF.PST.1.OMOO":[]}}
+կայիր~{"structure" : ["կայիր"], "tags" : {"IMPF.PST.2.OMOO":[]}}
+կար~{"structure" : ["կար"], "tags" : {"IMPF.PST.3.OMOO":[]}}
+կայինք~{"structure" : ["կայինք"], "tags" : {"IMPF.PST.1.PLU":[]}}
+կալիք~{"structure" : ["կալիք"], "tags" : {"IMPF.PST.2.PLU":[]}}
+կային~{"structure" : ["կային"], "tags" : {"IMPF.PST.3.PLU": []}}

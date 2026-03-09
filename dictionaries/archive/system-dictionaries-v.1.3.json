@@ -1,0 +1,197 @@
+{
+	"INFO": "User Dictionaries file system hierarchy (RFC 8259 valid)",
+	"WARN": "Dictionary names (in 'list' variables must be unique. Otherwise only first same name Dictionary will be loaded into the system",
+	"VER": "1.2.0",
+	"prefixes": [
+		{
+			"type": "prefixes",
+			"rank": "01",
+			"list": [
+				"1-0-prefix-terminal.txt",
+				"1-1-prefix-ch.txt",
+				"1-2-prefix-k.txt"
+			]
+		},
+		{
+			"type": "prefixes",
+			"rank": "02",
+			"list": [
+				"2-1-negative.txt"
+			]
+		},
+		{
+			"type": "prefixes",
+			"rank": "03",
+			"list": [
+				"3-1-prefix-time.txt",
+				"3-2-prefix-relation.txt"
+			]
+		},
+		{
+			"type": "prefixes",
+			"rank": "04",
+			"list": [
+				"4-1-prefix-space.txt"
+			]
+		}
+	],
+	"postfixes": [
+		{
+			"type": "postfixes",
+			"rank": "01",
+			"list": [
+				"1-1-articles.txt",
+				"1-2-plural-terminal.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "02",
+			"list": [
+				"2-2-declension.txt",
+				"2-1-repetitive-declension.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "03",
+			"list": [
+				"3-1-declension.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "04",
+			"list": [
+				"4-1-plural.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "05",
+			"list": [
+				"5-0-declension.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "06",
+			"list": [
+				"6-1-nomenal8un.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "07",
+			"list": [
+				"7-1-participle-mood.txt",
+				"7-3-subjunctive.txt",
+				"7-2-past-perfect.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "08",
+			"list": [
+				"8-1-infinitive.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "09",
+			"list": [
+				"9-1-imperfective.txt",
+				"9-2-perfective.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "10",
+			"list": [
+				"10-1-voice.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "11",
+			"list": [
+				"11-1-verbal.txt",
+				"11-2-multiplicative.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "12",
+			"list": [
+				"12-1-adverbal.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "13",
+			"list": [
+				"13-2-future-participle.txt",
+				"13-1-adjective.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "14",
+			"list": [
+				"14-1-alternation.txt"
+			]
+		},
+		{
+			"type": "postfixes",
+			"rank": "15",
+			"list": [
+				"15-1-nomenal.txt"
+			]
+		}
+	],
+	"stems": [
+		{
+			"type": "stems",
+			"rank": "00",
+			"list": [
+				"0-2-verb-stems.txt",
+				"0-1-root-stems.txt",
+				"0-3-natural-stems.txt"
+			]
+		}
+	],
+	"immutables": [
+		{
+			"type": "immutables",
+			"rank": "00",
+			"list": [
+				"0-5-abbreviations.txt",
+				"0-6-auxiliary-verb.txt",
+				"0-7-conjunctions.txt",
+				"0-8-adpositons.txt",
+				"0-9-modal.txt",
+				"0-10-particles.txt"
+			]
+		}
+	],
+	"names": [
+		{
+			"type": "names",
+			"rank": "00",
+			"list": [
+				"0-4-proper-stems.txt"
+			]
+		}
+	],
+	"lexemes": [
+		{
+			"type": "lexemes",
+			"rank": "21",
+			"list": [
+				"21-1-modal.txt",
+				"21-2-conjunctions.txt",
+				"21-3-adpositons.txt"
+			]
+		}
+	]
+}

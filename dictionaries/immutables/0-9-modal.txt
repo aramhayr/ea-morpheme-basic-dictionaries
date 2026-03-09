@@ -1,0 +1,129 @@
+ախր~{"structure" : ["ախր"], "tags" : {"MOD.EVAL":[]}}
+ահա~{"structure" : ["ահա"], "tags" : {"MOD.INDX":[]}}
+ահավասիկ~{"structure" : ["ահավասիկ"], "tags" : {"MOD.INDX":[]}}
+այդուհանդերձ~{"structure" : ["այդ", "ու", "հանդերձ"], "tags" : {"MOD.SBMS" : []}}
+այդուհետ~{"structure" : ["այդ", "ու", "հետ"], "tags" : {"MOD.INDX" : []}}
+այդուհետեւ~{"structure" : ["այդ", "ու", "հետեւ"], "tags" : {"MOD.INDX" : []}}
+այդպիսով~{"structure" : ["այդպիսով"], "tags" : {"MOD.INDX" : []}}
+այդուամենայնիվ~{"structure" : ["այդուամենայնիվ"], "tags":{"MOD.SBMS":[]}}
+այևս~{"structure" : ["այևս"], "tags" : {"MOD" : []}}
+այնինչ~{"structure" : ["այնինչ"], "tags" : {"MOD" : []}}
+այնմ~{"structure" : ["այնմ"], "tags" : {"MOD" : []}}
+այնուամենայնիվ~{"structure" : ["այնուամենայնիվ"], "tags" : {"MOD.SBMS":[]}}
+այնուհանդերձ~{"structure" : ["այնուհանդերձ"], "tags" : {"MOD" : []}}
+այնուհետ~{"structure" : ["այնուհետ"], "tags" : {"MOD" : []}}
+այնուհետեւ~{"structure" : ["այնուհետեւ"], "tags" : {"MOD" : []}}
+այնուհետև~{"structure" : ["այնուհետև"], "tags" : {"MOD" : []}}
+այնպես~{"structure" : ["այնպես"], "tags" : {"MOD" : []}}
+այո~{"structure" : ["այո"], "tags" : {"MOD.AFRM":[]}}
+այսինչ~{"structure" : ["այսինչ"], "tags" : {"MOD" : []}}
+այսինքն~{"structure" : ["այսինքն"], "tags" : {"MOD" : []}}
+այսմ~{"structure" : ["այսմ"], "tags" : {"MOD" : []}}
+այսուամենայնիվ~{"structure" : ["այսուամենայնիվ"], "tags" : {"MOD.SBMS" : []}}
+այսուհանդերձ~{"structure" : ["այսուհանդերձ"], "tags" : {"MOD" : []}}
+այսուհետ~{"structure" : ["այսուհետ"], "tags" : {"MOD" : []}}
+այսուհետեւ~{"structure" : ["այսուհետեւ"], "tags" : {"MOD" : []}}
+այսուհետև~{"structure" : ["այսուհետև"], "tags" : {"MOD" : []}}
+այսպիսով~{"structure" : ["այսպիսով"], "tags" : {"MOD" : []}}
+այսօրևեթ~{"structure" : ["այսօրևեթ"], "tags" : {"MOD" : []}}
+անգամ~{"structure" : ["անգամ"], "tags" : {"MOD.INTS":[]}}
+անկասկած~{"structure" : ["անկասկած"], "tags" : {"MOD.AFRM":[]}}
+անշուշտ~{"structure" : ["անշուշտ"], "tags" : {"MOD.AFRM":[]}}
+անպայման~{"structure" : ["անպայման"], "tags" : {"MOD.AFRM":[]}}
+անպատճառ~{"structure" : ["անպատճառ"], "tags" : {"MOD.AFRM":[]}}
+անտարակույս~{"structure" : ["անտարակույս"], "tags" : {"MOD.AFRM":[]}}
+անտարակույս~{"structure" : ["անտարակույս"], "tags" : {"MOD" : []}}
+ապա~{"structure" : ["ապա"], "tags" : {"MOD.VLTN":[]}}
+առանց~{"structure" : ["առանց"], "tags" : {"MOD": [], "PREP.PROP":[]}}
+առհասարակ~{"structure" : ["առհասարակ"], "tags" : {"MOD" : []}}
+ասես~{"structure" : ["ասես"], "tags" : {"MOD.DUB": [], "VERB.SBJ.FUT":[]}}
+արդարեւ~{"structure" : ["արդարեւ"], "tags" : {"MOD.AFRM":[]}}
+արդարև~{"structure" : ["արդարև"], "tags" : {"MOD" : []}}
+արդյոք~{"structure" : ["արդյոք"], "tags" : {"MOD.DUB":[]}}
+բարեբախտաբար~{"structure" : ["բարեբախտաբար"], "tags" : {"MOD.EVAL":[]}}
+գեթ~{"structure" : ["գեթ"], "tags" : {"MOD.LIMT":[]}}
+գոնե~{"structure" : ["գոնե"], "tags" : {"MOD.LIMT":[]}}
+գուցե~{"structure" : ["գուցե"], "tags" : {"MOD.DUB":[]}}
+գուցեեւ~{"structure" : ["գուցեեւ"], "tags" : {"MOD" : []}}
+գրեթե~{"structure" : ["գրեթե"], "tags" : {"MOD.EVAL" : []}}
+դե~{"structure" : ["դե"], "tags" : {"MOD.VLTN":[]}}
+դեռեւս~{"structure" : ["դեռեւս"], "tags" : {"MOD" : []}}
+դեռևս~{"structure" : ["դեռևս"], "tags" : {"MOD" : []}}
+դժբախտաբար~{"structure" : ["դժբախտաբար"], "tags" : {"MOD.EVAL":[]}}
+դժվար~{"structure" : ["դժվար"], "tags" : {"MOD.DUB": [], "ADV":[]}, "lexeme" : 2}
+դիցուք~{"structure" : ["դիցուք"], "tags" : {"MOD.DUB":[]}, "lexeme" : 2}
+երանի~{"structure" : ["երանի"], "tags" : {"MOD.DESR":[]}, "lexeme" : 2}
+երբեւէ~{"structure" : ["երբեւէ"], "tags" : {"MOD" : []}}
+երբևէ~{"structure" : ["երբևէ"], "tags" : {"MOD" : []}}
+երբեւիցե~{"structure" : ["երբեւիցե"], "tags" : {"MOD" : []}}
+երբևիցե~{"structure" : ["երբևիցե"], "tags" : {"MOD" : []}}
+երեւի~{"structure" : ["երեւի"], "tags" : {"MOD.DUB":[]}, "lexeme" : 2}
+երևի~{"structure" : ["երևի"], "tags" : {"MOD.DUB":[]}, "lexeme" : 2}
+երնեկ~{"structure" : ["երնեկ"], "tags" : {"MOD.DESR":[]}, "lexeme" : 2}
+եւեթ~{"structure" : ["եւեթ"], "tags" : {"MOD.INTS":[]}}
+թեկուզ~{"structure" : ["թեկուզ"], "tags" : {"MOD.LIMT":[]}, "lexeme" : 2}
+թեկուզև~{"structure" : ["թեկուզև"], "tags" : {"MOD.LIMT" : []}}
+թեկուզեւ~{"structure" : ["թեկուզեւ"], "tags" : {"MOD.LIMT" : []}}
+թեպետ~{"structure" : ["թեպետ"], "tags" : {"STM.LIMT" : []}}
+թեպետև~{"structure" : ["թեպետև"], "tags" : {"STM.LIMT" : []}}
+թերեւս~{"structure" : ["թերեւս"], "tags" : {"MOD.DUB":[]}}
+թող~{"structure" : ["թող"], "tags" : {"MOD.VLTN":[]}}
+իբր~{"structure" : ["իբր"], "tags" : {"MOD.DUB":[]}, "lexeme" : 2}
+իբրև~{"structure" : ["իբրև"], "tags" : {"MOD.DUB" : []}}
+իբրեւ~{"structure" : ["իբրեւ"], "tags" : {"MOD.DUB":[]}, "lexeme" : 2}
+իհարկե~{"structure" : ["իհարկե"], "tags" : {"MOD.AFRM":[]}}
+ինչ~{"structure" : ["ինչ"], "tags" : {"MOD.SBMS": [], "PRON.REL.N":[]}, "lexeme" : 4}
+ինչեւէ~{"structure" : ["ինչեւէ"], "tags" : {"MOD.SBMS":[]}}
+ինչեւիցե~{"structure" : ["ինչեւիցե"], "tags" : {"MOD.SBMS":[]}}
+իսկապես~{"structure" : ["իսկապես"], "tags" : {"MOD.AFRM":[]}}
+իսկեւիսկ~{"structure" : ["իսկեւիսկ"], "tags" : {"MOD.AFRM":[]}}
+իրապես~{"structure" : ["իրապես"], "tags" : {"MOD.AFRM" : []}}
+իրավ~{"structure" : ["իրավ"], "tags" : {"MOD.AFRM":[]}}
+իրավամբ~{"structure" : ["իրավամբ"], "tags" : {"MOD.AFRM":[]}}
+իրոք~{"structure" : ["իրոք"], "tags" : {"MOD.AFRM":[]}}
+լոկ~{"structure" : ["լոկ"], "tags" : {"MOD.LIMT":[]}}
+խոմ~{"structure" : ["խոմ"], "tags" : {"MOD.DUB":[]}}
+կարծեմ~{"structure" : ["կարծեմ"], "tags" : {"MOD.DUB":[]}}
+կարծես~{"structure" : ["կարծես"], "tags" : {"MOD.DUB":[]}, "lexeme" : 2}
+հազիվ~{"structure" : ["հազիվ"], "tags" : {"MOD.DUB":[]}, "lexeme" : 2}
+համենայն~{"structure" : ["համենայն"], "tags" : {"MOD.SBMS":[]}, "lexeme" : 2}
+հապա~{"structure" : ["հապա"], "tags" : {"MOD.VLTN":[]}}
+հավաստյավ~{"structure" : ["հավաստյավ"], "tags" : {"MOD.AFRM":[]}}
+հատկապես~{"structure" : ["հատկապես"], "tags" : {"MOD.AFRM":[]}}
+հարկավ~{"structure" : ["հարկավ"], "tags" : {"MOD.AFRM":[]}}
+հենց~{"structure" : ["հենց"], "tags" : {"MOD.INTS":[]}, "lexeme" : 2}
+հիրավի~{"structure" : ["հիրավի"], "tags" : {"MOD.AFRM":[]}}
+հո~{"structure" : ["հո"], "tags" : {"MOD.DUB":[]}}
+ճիշտ~{"structure" : ["ճիշտ"], "tags" : {"MOD.AFRM":[]}}
+ճշմարիտ~{"structure" : ["ճշմարիտ"], "tags" : {"MOD.AFRM":[]}}
+մանավանդ~{"structure" : ["մանավանդ"], "tags" : {"MOD.INTS":[]}}
+մի~{"structure" : ["մի"], "tags" : {"MOD.VLTN":[],"PRT.PROH":[], "PRT.SBJ":[]}}
+միայն~{"structure" : ["միայն"], "tags" : {"MOD.DUB":[]}, "lexeme" : 2}
+միգուցե~{"structure" : ["միգուցե"], "tags" : {"MOD.DUB":[]}}
+միթե~{"structure" : ["միթե"], "tags" : {"MOD.DUB":[]}}
+միմիայն~{"structure" : ["միմիայն"], "tags" : {"MOD.LIMT":[]}}
+մինչդեռ~{"structure" : ["մինչդեռ"], "tags" : {"MOD.AFRM" : []}}
+մինչեւ~{"structure" : ["մինչեւ"], "tags" : {"MOD.INTS": [], "ADV":[]}, "lexeme" : 2}
+մնաց~{"structure" : ["մնաց"], "tags" : {"MOD":[]}}
+նախեւառաջ~{"structure" : ["նախեւառաջ"], "tags" : {"MOD" : []}}
+նամանավանդ~{"structure" : ["նամանավանդ"], "tags" : {"MOD.INTS":[]}}
+նույնիսկ~{"structure" : ["նույնիսկ"], "tags" : {"MOD.INTS":[]}}
+ոչ~{"structure" : ["ոչ"], "tags" : {"MOD.RJCT":[]}, "lexeme" : 2}
+ով~{"structure" : ["ով"], "tags" : {"MOD.DUB":[]}}
+ովեւէ~{"structure" : ["ովեւէ"], "tags" : {"MOD.SBMS" : []}}
+որ~{"structure" : ["որ"], "tags" : {"MOD": [], "PRON.REL":[],"STM.NOML" : []}}
+որեւէ~{"structure" : ["որեւէ"], "tags" : {"MOD.SBMS" : []}}
+որևէ~{"structure" : ["որևէ"], "tags" : {"MOD.SBMS" : []}}
+որեւիցե~{"structure" : ["որեւիցե"], "tags" : {"MOD.SBMS" : []}}
+որևիցե~{"structure" : ["որևիցե"], "tags" : {"MOD.SBMS" : []}}
+ուր~{"structure" : ["ուր"], "tags" : {"MOD.DUB":[]}}
+չլինի~{"structure" : ["չլինի"], "tags" : {"MOD.DUB": [], "VERB.SBJ.FUT":[]}}
+սոսկ~{"structure" : ["սոսկ"], "tags" : {"MOD.LIMT":[]}}
+տարաբախտաբար~{"structure" : ["տարաբախտաբար"], "tags" : {"MOD.EVAL":[]}}
+ցավոք~{"structure" : ["ցավոք"], "tags" : {"MOD.EVAL":[]}}
+չնայած~{"structure" : ["չնայած"], "tags" : {"MOD.EVAL" : []}, "lexeme" : 2}
+թերեւս~{"structure" : ["թերեւս"], "tags":{"MOD.DUB":[]}}
+թերևս~{"structure" : ["թերևս"], "tags":{"MOD.DUB":[]}}
+ավաղ~{"structure" : ["ավաղ"], "tags" : {"MOD" : []}}
+թեպետեւ~{"structure" : ["թեպետեւ"], "tags":{"MOD.INTS":[]}}
+համենայնդեպս~{"structure" : ["համենայնդեպս"], "tags":{"MOD.LIMT":[]}}

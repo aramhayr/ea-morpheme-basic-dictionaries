@@ -1,0 +1,6 @@
+արտա~{"structure" : ["արտա"], "tags" : {"PRE.REL.ORLT":[]}}
+առ~{"structure" : ["առ"], "tags" : {"PRE.REL.ORLT":[]}}
+ետ~{"structure" : ["ետ"], "tags" : {"PRE.REL.ORLT":[]}}
+ետա~{"structure" : ["ետ", "ա"], "tags" : {"PRE.REL.ORLT":[]}}
+ետնա~{"structure" : ["ետ", "նա"], "tags" : {"PRE.REL.ORLT":[]}}
+ներ~{"structure" : ["ներ"], "tags" : {"PRE.REL.ORLT": [], "STM":[]}}

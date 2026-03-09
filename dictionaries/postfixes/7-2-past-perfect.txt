@@ -1,0 +1,12 @@
+ա~{"structure" : ["ա"], "tags" : {"POX.NOUN.G.DAN":[], "POX.PTE.1":[],"POX.SBJ.FUT.3":[]}}
+ավ~{"structure" : ["ավ"], "tags" : {"POX.PTE.3":[]}}
+ար~{"structure" : ["ար"], "tags" : {"POX.PTE.2":[]}}
+աց~{"structure" : ["ա", "ց"], "tags" : {"POX.NOML":[], "POX.PTE.3":[], "POX.PRFV.HA.OASP":[]}}
+եց~{"structure" : ["եց"], "tags" : {"POX.PTE.3":[], "POX.PRFV.HE.OASP":[]}}
+ացին~{"structure" : ["աց", "ին"], "tags" : {"POX.PTE.3.PLU":[]}}
+աք~{"structure" : ["ա", "ք"], "tags" : {"POX.PTE.2.PLU":[]}}
+եցին~{"structure" : ["եց", "ին"], "tags" : {"POX.PTE.3.PLU":[]}}
+եք~{"structure" : ["ե", "ք"], "tags" : {"POX.PTE.2.PLU":[]}}
+ին~{"structure" : ["ի","ն"], "tags" : {"POX.PTE.3.PLU":[]}}
+ինք~{"structure" : ["ին", "ք"], "tags" : {"POX.PTE.1.PLU":[]}}
+իք~{"structure" : ["ի", "ք"], "tags" : {"POX.NOUN": [], "POX.PTE.2.PLU":[]}}

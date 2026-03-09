@@ -1,0 +1,164 @@
+1~{"meaning":"1-ին դեմք","english":"1st person","rank":1400,"type":"Ա1.2","parent":"PERS"}
+2~{"meaning":"2-րդ դեմք","english":"2nd person","rank":1400,"type":"Ա1.2","parent":"PERS"}
+3~{"meaning":"3-րդ դեմք","english":"3rd person","rank":1400,"type":"Ա1.2","parent":"PERS"}
+A~{"meaning":"բացառական","english":"Ablative","rank":1300,"type":"Ե2.1","parent":"CASE"}
+ABBR~{"meaning":"հապավում","english":"abbreviation","rank":400,"type":"Ա1.1","parent":"NOML"}
+ABST~{"meaning":"վերացական","english":"abstract","rank":0,"type":"Ա1.3","parent":"CLASS"}
+ACTV~{"meaning":"ներգործական","english":"active voice","rank":600,"type":"Ա1.4","parent":"VOIC"}
+ADJ~{"meaning":"որակական ածական","english":"adjective","rank":400,"type":"Ա1.1","parent":"NOML"}
+ADJP~{"meaning":"հարաբերական ածական","english":"pronominal adjective","rank":400,"type":"Ա1.1","parent":"NOML"}
+ADP~{"meaning":"կապ","english":"adposition (pre- and post-position)","rank":400,"type":"Ա1.1","parent":"POS"}
+ADV~{"meaning":"մակբայ","english":"adverb","rank":400,"type":"Ա1.1","parent":"POS"}
+AFRM~{"meaning":"հաստատական եղանականիշ","english":"affirmative mood","rank":500,"type":"Դ3","parent":"MOD"}
+ALT~{"meaning":"հնչյունափոխ","english":"alternated","rank":6000,"type":"Ա1.2","parent":"OPR"}
+AMBT~{"meaning":"երկանցողական","english":"ambitransitive","rank":450,"type":"Ա1.4","parent":"TSVT"}
+ANIM~{"meaning":"շնչավոր","english":"animate","rank":0,"type":"Ա1.3","parent":"CLASS"}
+ANY~{"meaning":"կամայական` գործածվում է սահմանափակումներում","english":"any morpheme: used as constraint","rank": 0,"type":"Ա1.2","parent":"OPR"}
+ART~{"meaning":"հոդ","english":"article","rank":0,"type":"Ա1.3","parent":"PRDGM"}
+ASPC~{"meaning":"կերպ","english":"aspect","rank":3000,"type":"Ա1.4","parent":"PRDGM"}
+AUX~{"meaning":"օժանդակ բայ","english":"auxiliary verb","rank":500,"type":"Ա1.4","parent":"VERB"}
+BA~{"meaning":"կցորդ Ա","english":"bridge A","rank":20,"type":"Ա1.2","parent":"BRDG"}
+BE~{"meaning":"կցորդ Ե","english":"bridge E","rank":20,"type":"Ա1.2","parent":"BRDG"}
+BRDG~{"meaning":"կցորդ (Ա,Ե,Ո,Ու). չգործածվող [դեռ] Ներույթներ","english":"bridge (A,E,Vo,U) - not in use ","rank":10,"type":"Ա1.2","parent":"ISRT"}
+BU~{"meaning":"կցորդ Ու","english":"bridge U","rank":20,"type":"Ա1.2","parent":"BRDG"}
+BVO~{"meaning":"կցորդ Ո","english":"bridge Vo","rank":20,"type":"Ա1.2","parent":"BRDG"}
+C~{"meaning":"ուղեկցական","english":"Comitative","rank":1300,"type":"Ե2.1","parent":"CASE"}
+CASE~{"meaning":"հոլով","english":"case","rank":0,"type":"Ա1.3","parent":"PRDGM"}
+CLASS~{"meaning":"դաս","english":"class","rank":0,"type":"Ա1.3","parent":"GRAMM"}
+COLL~{"meaning":"հավաքական","english":"collective","rank":1100,"type":"Ա1.2","parent":"NUMB"}
+COMN~{"meaning":"ընդհանրական","english":"common","rank":0,"type":"Ա1.2","parent":"CLASS"}
+COND~{"meaning":"պայմանական","english":"conditional","rank":900,"type":"Ա1.4","parent":"MOOD"}
+CONJ~{"meaning":"շաղկապ","english":"conjunctions","rank":400,"type":"Ա1.1","parent":"POS"}
+CONT~{"meaning":"ընթացական (անկատար) դերբայ","english":"continuous (present) participle","rank":900,"type":"Ա1.4","parent":"MOOD"}
+CRDL~{"meaning":"բացարձակ [թվական]","english":"cardinal [numeral]","rank":500,"type":"Ա1.3","parent":"CLASS"}
+CRSE~{"meaning":"հայհոյանք, անեծք","english":"curse","rank":500,"type":"Ա1.2","parent":"MOD"}
+CS~{"meaning":"պատճառական","english":"causative","rank":600,"type":"Ա1.4","parent":"VOIC"}
+D~{"meaning":"հանգական","english":"Dative","rank":1300,"type":"Ե2.1","parent":"CASE"}
+DA~{"meaning":"Ա հոլովում","english":"declension A","rank":40,"type":"Ա1.3","parent":"DECL"}
+DECL~{"meaning":"հոլովում (Ա,Ի,Ո,ևն)","english":"declension(A,I,VO,etc.)","rank":0,"type":"Ա1.3","parent":"GRAMM"}
+DEMV~{"meaning":"ցուցական","english":"demonstrative","rank":500,"type":"Դ3","parent":"PRON"}
+DGSG~{"meaning":"թվեր եւ նշաններ","english":"signed digits","rank":400,"type":"Ա1.1","parent":"OTHR"}
+DGT~{"meaning":"թվեր","english":"digits","rank":400,"type":"Ա1.1","parent":"OTHR"}
+DI~{"meaning":"Ի հոլովում. բացակա","english":"declension E; default","rank":40,"type":"Ա1.3","parent":"DECL"}
+DIM~{"meaning":"նվաստական","english":"diminutive","rank":500,"type":"Ա1.3","parent":"CLASS"}
+DIST~{"meaning":"բաշխական","english":"distributive","rank":500,"type":"Ա1.3","parent":"CLASS"}
+DSRE~{"meaning":"բաղձանքի եղանականիշ","english":"desiderative mood","rank":500,"type":"Դ3","parent":"MOD"}
+DTM~{"meaning":"ամսաթիվ, տեւողություն","english":"date, time, duration","rank":500,"type":"Ա1.3","parent":"NOUN"}
+DTMT~{"meaning":"որոշյալ","english":"indexical","rank":40,"type":"Ա1.2","parent":"PRON"}
+DTRM~{"meaning":"որոշյալ հոդ","english":"determinate [article, pronoun]","rank":1500,"type":"Ա1.3","parent":"ART"}
+DU~{"meaning":"Ու հոլովում","english":"declension U","rank":40,"type":"Ա1.3","parent":"DECL"}
+DUAL~{"meaning":"երկակի բայական հիմք","english":"dual verbal stem","rank":700,"type":"Ա1.2","parent":"ASPC"}
+DUB~{"meaning":"ենթադրական","english":"dubitative","rank":900,"type":"Ա1.4","parent":"MOOD"}
+DVA~{"meaning":"Վա հոլովում","english":"declension Va","rank":40,"type":"Ա1.3","parent":"DECL"}
+DVO~{"meaning":"Ո հոլովում","english":"declension VO","rank":40,"type":"Ա1.3","parent":"DECL"}
+EVAL~{"meaning":"հաստատական եղանականիշ","english":"affirmative","rank":500,"type":"Դ3","parent":"MOD"}
+EXCL~{"meaning":"բացականչական","english":"exclamation","rank":1600,"type":"Ա1.2","parent":"SIGN"}
+FAM~{"meaning":"ազգանուն","english":"family, last[name]","rank":600,"type":"Ա1.3","parent":"NAM"}
+FRCL~{"meaning":"կոտորակային [թվական]","english":"fractional [numeral]","rank":500,"type":"Ա1.3","parent":"CLASS"}
+FRGN~{"meaning":"օտար բառ","english":"other:foreign words,typos","rank":400,"type":"Ա1.1","parent":"OTHR"}
+FUT~{"meaning":"ապառնի","english":"future","rank":1000,"type":"Ա1.4","parent":"TENS"}
+G~{"meaning":"սեռական","english":"Genitive","rank":1300,"type":"Ե2.1","parent":"CASE"}
+GIV~{"meaning":"անձնանուն","english":"given, first[name]","rank":600,"type":"Ա1.3","parent":"NAM"}
+GRT~{"meaning":"ողջունում","english":"greeting","rank":500,"type":"Ա1.2","parent":"MOD"}
+HA~{"meaning":"լծորդ Ա","english":"harness A","rank":30,"type":"Ա1.4","parent":"HARN"}
+HARN~{"meaning":"լծորդ (Ա,Ե)","english":"harness (A,E)","rank":0,"type":"Ա1.4","parent":"GRAMM"}
+HE~{"meaning":"լծորդ Ե. բացակա","english":"harness E; default","rank":30,"type":"Ա1.4","parent":"HARN"}
+IMM~{"meaning":"անփոփոխ ինքնուրույն բառաձեւ","english":"immutable word","rank":10,"type":"Ա1.2","parent":"MORPH"}
+IMP~{"meaning":"հրամայական","english":"imperative","rank":900,"type":"Ա1.4","parent":"MOOD"}
+IMPF~{"meaning":"անկատար","english":"imperfect","rank":700,"type":"Ա1.4","parent":"ASPC"}
+INDC~{"meaning":"սահմանական","english":"indicative,declarative","rank":900,"type":"Ա1.4","parent":"MOOD"}
+INDF~{"meaning":"անորոշ","english":"indefinite pronoun","rank":500,"type":"Ա1.3","parent":"PRON"}
+INDT~{"meaning":"անորոշ բայարմատ","english":"indeterminate verbal stem","rank":700,"type":"Ա1.3","parent":"ASPC"}
+INDX~{"meaning":"ցուցական","english":"indexical","rank":500,"type":"Դ3","parent":"PRON"}
+INF~{"meaning":"անորոշ","english":"infinitive","rank":500,"type":"Ա1.4","parent":"VERB"}
+INMT~{"meaning":"անշունչ","english":"inanimate","rank":0,"type":"Ա1.3","parent":"CLASS"}
+INTJ~{"meaning":"ձայնարկություն","english":"interjection","rank":400,"type":"Ա1.2","parent":"NAT"}
+INTR~{"meaning":"հարցական","english":"interrogative","rank":1600,"type":"Ա1.2","parent":"SIGN"}
+INTS~{"meaning":"սաստկական եղանականիշ","english":"intensive","rank":500,"type":"Դ3","parent":"MOD"}
+ISRT~{"meaning":"ներույթ","english":"insert","rank":10,"type":"Ա1.2","parent":"MORPH"}
+KIN~{"meaning":"ազգակցություն","english":"kinship","rank":500,"type":"Ա1.3","parent":"NOUN"}
+L~{"meaning":"ներգոյական","english":"Locative","rank":1300,"type":"Ե2.1","parent":"CASE"}
+LIMT~{"meaning":"սահմանափակման եղանականիշ","english":"limitative mood","rank":500,"type":"Դ3","parent":"MOD"}
+MIX~{"meaning":"նշանների խառնորդ","english":"other: mixture of characters","rank":400,"type":"Ա1.1","parent":"OTHR"}
+MOD~{"meaning":"եղանակավորող","english":"modal","rank":400,"type":"Ա1.2","parent":"POS"}
+MOOD~{"meaning":"եղանակ","english":"mood (mode)","rank":3000,"type":"Ա1.4","parent":"PRDGM"}
+MULT~{"meaning":"բազմապատկական","english":"multiplicative","rank":450,"type":"Ա1.4","parent":"CLASS"}
+N~{"meaning":"անվանական","english":"Nominative","rank":1300,"type":"Ե2.1","parent":"CASE"}
+NAM~{"meaning":"անուն","english":"name","rank":500,"type":"Ա1.3","parent":"NOUN"}
+NAT~{"meaning":"բնաձայն","english":"natural sounds","rank":400,"type":"Ա1.2","parent":"POS"}
+NEG~{"meaning":"ժխտական","english":"negative","rank":200,"type":"Ա1.2","parent":"CLASS"}
+NEGP~{"meaning":"ժխտական","english":"negative","rank":200,"type":"Ա1.2","parent":"MOOD"}
+NEGV~{"meaning":"ժխտական","english":"negative","rank":200,"type":"Ա1.2","parent":"PRON"}
+NEUT~{"meaning":"չեզոք","english":"neuter","rank":600,"type":"Ա1.4","parent":"VOIC"}
+NHUM~{"meaning":"ոչ մարդկային ձայնարկություն","english":"non human natural sound","rank":400,"type":"Ա1.2","parent":"NAT"}
+NOML~{"meaning":"անվանական ձեւ","english":"nominal","rank":300,"type":"Ա1.2","parent":"POS"}
+NOUN~{"meaning":"գոյական","english":"nouns (common and proper)","rank":400,"type":"Ա1.1","parent":"NOML"}
+NPLU~{"meaning":"ոչ հոգնակի (եզակի, որ չունի հոգնակի)","english":"non-plural","rank":1100,"type":"Ա1.2","parent":"NUMB"}
+NSIN~{"meaning":"ոչ եզակի (հոգնակի, որ չունի եզակի)","english":"non-singular","rank":1100,"type":"Ա1.2","parent":"NUMB"}
+NT~{"meaning":"ոչ եզրային","english":"non-terminal","rank":0,"type":"Ա1.2","parent":"OPR"}
+NTRV~{"meaning":"անանցողական","english":"intransitive","rank":450,"type":"Ա1.4","parent":"TSVT"}
+NUM~{"meaning":"թվական","english":"numeral","rank":400,"type":"Ա1.1","parent":"NOML"}
+NUMB~{"meaning":"թիվ","english":"number","rank":0,"type":"Ա1.1","parent":"PRDGM"}
+O~{"meaning":"իրական","english":"Objective","rank":1300,"type":"Ե2.1","parent":"CASE"}
+OASP~{"meaning":"կերպային վերջածանց, հոդեր (բացի -ն-ից)","english":"terminal postfix, articles position=12","rank":3000,"type":"Ա1.2","parent":"OPR"}
+OBL~{"meaning":"հարկադրական","english":"obligative","rank":900,"type":"Ա1.4","parent":"MOOD"}
+OCSE~{"meaning":"հոլովային վերջածանց","english":"case postfix, position=19","rank":3000,"type":"Ա1.2","parent":"OPR"}
+OMOO~{"meaning":"եղանակային վերջածանց, հոդեր (բացի -ն-ից)","english":"terminal postfix, articles position=14","rank":3000,"type":"Ա1.2","parent":"OPR"}
+ONEG~{"meaning":"ժխտական նախածանց","english":"negative prefix, position=2","rank":3000,"type":"Ա1.2","parent":"OPR"}
+ONMC~{"meaning":"հոլովվող հոլովային վերջածանց","english":"declensive case postfix, position=16","rank":3000,"type":"Ա1.2","parent":"OPR"}
+ONML~{"meaning":"անվանական միջածանց","english":"nomenal postfix, position=7","rank":3000,"type":"Ա1.2","parent":"OPR"}
+OPRT~{"meaning":"եզրային նախածանց","english":"terminal prefixes, position=1","rank":3000,"type":"Ա1.2","parent":"OPR"}
+OPXT~{"meaning":"եզրային վերջածանց, հոդեր (բացի -ն-ից)","english":"terminal postfix, articles position=20","rank":3000,"type":"Ա1.2","parent":"OPR"}
+ORD~{"meaning":"դասական [թվական]","english":"ordinal [numeral]","rank":500,"type":"Ա1.3","parent":"CLASS"}
+ORLT~{"meaning":"հարաբերական նախածանց","english":"relational prefix, position=4","rank":3000,"type":"Ա1.2","parent":"OPR"}
+OTHR~{"meaning":"այլ բառ","english":"other words,typos","rank":400,"type":"Ա1.1","parent":"POS"}
+OTMP~{"meaning":"ժամանակային նախածանց","english":"temporal prefix, position=3","rank":3000,"type":"Ա1.2","parent":"OPR"}
+OUTN~{"meaning":"-ություն վերջածանց","english":"nomenal -tion postfix, position=15","rank":3000,"type":"Ա1.2","parent":"OPR"}
+OVOI~{"meaning":"սերռային վերջածանց, հոդեր (բացի -ն-ից)","english":"terminal postfix, articles position=11","rank":3000,"type":"Ա1.2","parent":"OPR"}
+PERS~{"meaning":"դեմք","english":"person","rank":0,"type":"Ա1.2","parent":"PRDGM"}
+PLC~{"meaning":"տեղանուՆ]","english":"place, location [name]","rank":600,"type":"Ա1.3","parent":"NAM"}
+PLU~{"meaning":"հոգնակի","english":"plural","rank":1100,"type":"Ա1.2","parent":"NUMB"}
+POSP~{"meaning":"ետադրություն","english":"postposition","rank":500,"type":"Ա1.2","parent":"ADP"}
+POX~{"meaning":"վերջածանց","english":"postfix","rank":10,"type":"Ա1.2","parent":"MORPH"}
+PPL~{"meaning":"դերբայ","english":"participle","rank":500,"type":"Ա1.2","parent":"VERB"}
+PRE~{"meaning":"նախածանց","english":"prefix","rank":10,"type":"Ա1.2","parent":"MORPH"}
+PREP~{"meaning":"նախադրություն","english":"preposition","rank":500,"type":"Ա1.2","parent":"ADP"}
+PRFV~{"meaning":"կատարյալ","english":"perfective","rank":700,"type":"Ա1.4","parent":"ASPC"}
+PROG~{"meaning":"համընթացական","english":"progressive","rank":900,"type":"Ա1.4","parent":"MOOD"}
+PROH~{"meaning":"արգելական","english":"prohibitive[particle,verb]","rank":900,"type":"Ա1.3","parent":"MOOD"}
+PRON~{"meaning":"դերանուն","english":"pronouns","rank":400,"type":"Ա1.1","parent":"POS"}
+PROP~{"meaning":"հատուկ անուն","english":"proper [name]","rank":600,"type":"Ա1.3","parent":"NAM"}
+PRS~{"meaning":"ներկա","english":"present","rank":1000,"type":"Ա1.4","parent":"TENS"}
+PRSN~{"meaning":"անձնական","english":"personal","rank":0,"type":"Ա1.2","parent":"PRON"}
+PRSP~{"meaning":"կատարելի","english":"prospective","rank":900,"type":"Ա1.4","parent":"MOOD"}
+PRT~{"meaning":"մասնիկ","english":"particles or other function words","rank":400,"type":"Ա1.1","parent":"POS"}
+PSSV~{"meaning":"ստացական","english":"possessive [pronoun, article]","rank":1500,"type":"Ա1.3","parent":"ART"}
+PST~{"meaning":"անցյալ","english":"past","rank":1000,"type":"Ա1.4","parent":"TENS"}
+FUTP~{"meaning":"ապառնի դերբայ","english":"future participle","rank":900,"type":"Ա1.2","parent":"MOOD"}
+PSTP~{"meaning":"վաղակատար դերբայ","english":"past participle","rank":900,"type":"Ա1.2","parent":"MOOD"}
+PTE~{"meaning":"անցյալ կատարյալ","english":"past perfect (preterite)","rank":900,"type":"Ա1.4","parent":"MOOD"}
+PV~{"meaning":"կրավորական","english":"passive voice","rank":600,"type":"Ա1.4","parent":"VOIC"}
+REFR~{"meaning":"հղում","english":"references","rank":400,"type":"Ա1.1","parent":"OTHR"}
+REL~{"meaning":"հարաբերական","english":"relative","rank":40,"type":"Ա1.2","parent":"GRAMM"}
+RFL~{"meaning":"փոխադարձ","english":"reflexive","rank":600,"type":"Ա1.2","parent":"VOIC"}
+RJCT~{"meaning":"ժխտական եղանականիշ","english":"rejective mood","rank":500,"type":"Դ3","parent":"MOD"}
+RLTV~{"meaning":"հարաբերական","english":"relative","rank":40,"type":"Ա1.2","parent":"PRON"}
+RSLT~{"meaning":"նախընթացական","english":"resultive","rank":900,"type":"Ա1.4","parent":"MOOD"}
+SBJ~{"meaning":"ըղձական","english":"subjunctive","rank":900,"type":"Ա1.4","parent":"MOOD"}
+SBMS~{"meaning":"զիջական եղանականիշ","english":"submissive mood","rank":500,"type":"Դ3","parent":"MOD"}
+SIGN~{"meaning":"նշան","english":"sign","rank":0,"type":"Ա1.2","parent":"SYNT"}
+SIN~{"meaning":"եզակի","english":"singular","rank":1100,"type":"Ա1.2","parent":"NUMB"}
+SLT~{"meaning":"նախածանց չստացող հիմք","english":"left terminal stem","rank":10,"type":"Ա1.2","parent":"MORPH"}
+SPRL~{"meaning":"գերադրական","english":"superlative","rank":500,"type":"Ա1.3","parent":"GRAMM"}
+STA~{"meaning":"ինքնուրույն հիմք","english":"standalone stem","rank":10,"type":"Ա1.2","parent":"MORPH"}
+STM~{"meaning":"պարզ հիմք","english":"stem","rank":10,"type":"Ա1.2","parent":"MORPH"}
+STRS~{"meaning":"շեշտ","english":"stress","rank":1600,"type":"Ա1.2","parent":"SIGN"}
+SYN~{"meaning":"զուգընթացական","english":"synchronal","rank":900,"type":"Ա1.4","parent":"MOOD"}
+T~{"meaning":"եզրային, հիմքի դեպքում` աջից. տերեւ","english":"terminal, for stem from the right; leaf","rank":0,"type":"Ա1.2","parent":"OPR"}
+TENS~{"meaning":"ժամանակ","english":"tense","rank":3000,"type":"Ա1.4","parent":"PRDGM"}
+TRNV~{"meaning":"անցողական","english":"transitive","rank":450,"type":"Ա1.4","parent":"TSVT"}
+TSVT~{"meaning":"անցողականություն","english":"transitivity","rank":0,"type":"Ա1.4","parent":"GRAMM"}
+VERB~{"meaning":"բայ","english":"verbs (all tenses and modes)","rank":400,"type":"Ա1.1","parent":"POS"}
+VLTN~{"meaning":"կամային եղանականիշ","english":"voluntative mood","rank":500,"type":"Դ3","parent":"MOD"}
+VOIC~{"meaning":"սեռ","english":"voice","rank":3000,"type":"Ա1.4","parent":"PRDGM"}
+X~{"meaning":"վրիպակ","english":"typos","rank":400,"type":"Ա1.1","parent":"OTHR"}

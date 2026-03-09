@@ -1,0 +1,6 @@
+աբար~{"structure" : ["աբար"], "tags" : {"POX.ADV":[]}}
+արեն~{"structure" : ["ար", "ե", "ն"], "tags" : {"POX.ADV":[]}}
+երեն~{"structure" : ["եր", "ե", "ն"], "tags" : {"POX.SBJ.FUT.3.PLU": [], "POX.ADV":[{"p":0, "n": true, "m" : true, "v":"POX.NOUN"}]}}
+որեն~{"structure" : ["որ", "ե", "ն"], "tags" : {"POX.ADV":[]}}
+պատիկ~{"structure" : ["պատիկ"], "tags" : {"POX.ADV":[], "POX.NUM":[]}}
+ապատիկ~{"structure" : ["ա","պատիկ"], "tags" : {"POX.ADV":[], "POX.NUM":[]}}

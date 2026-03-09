@@ -1,0 +1,12 @@
+ան~{"structure" : ["ա","ն"], "tags" : {"POX.IMPF.HA.OASP":[], "STM.IMPF":[], "POX.ADJ": [], "POX.NOUN.DA.N": [], "POX.NOUN.DA.G":[], "POX.SBJ.FUT.3.PLU":[], "POX.PTE.3.PLU":[]}}
+արան~{"structure" : ["ար","ա","ն"], "tags" : {"POX.NOUN":[]}, "meaning" : "-ան shadows"}
+են~{"structure" : ["են"], "tags" : {"POX.IMPF.HE.OASP":[]}}
+ն~{"structure" : ["ն"], "tags" : {"POX.IMPF.OASP":[], "POX.ADJ.ALT.ONML":[], "ISRT": []}}
+չ~{"structure" : ["չ"], "tags" : {"POX.NOML.ALT":[], "POX.IMPF.OASP":[]}}
+աց~{"structure" : ["ա", "ց"], "tags" : {"POX.NOML":[], "POX.PTE.3":[], "POX.PRFV.HA.OASP":[]}}
+եց~{"structure" : ["եց"], "tags" : {"POX.PTE.3":[], "POX.PRFV.HE.OASP":[]}}
+ր~{"structure" : ["ր"], "tags" : {"POX.PRFV.OASP":[]}}
+եղեն~{"structure" : ["եղեն"], "tags" : {"POX.NOUN":[]}, "meaning" : "-են shadows"}
+արեն~{"structure" : ["ար", "ե", "ն"], "tags" : {"POX.ADV":[]}, "meaning" : "-են shadows"}
+երեն~{"structure" : ["եր", "ե", "ն"], "tags" : {"POX.SBJ.FUT.3.PLU": [], "POX.ADV":[{"p":0, "n": true, "m" : true, "v":"POX.NOUN"}]}, "meaning" : "-են shadows"}
+որեն~{"structure" : ["որ", "ե", "ն"], "tags" : {"POX.ADV":[]}, "meaning" : "-են shadows"}

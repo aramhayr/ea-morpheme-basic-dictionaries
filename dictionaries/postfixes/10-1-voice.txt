@@ -1,0 +1,10 @@
+ացվ~{"structure" : ["աց","վ"], "tags" : {"NT.POX.RFL.OVOI":[]}}
+եցվ~{"structure" : ["եց","վ"], "tags" : {"NT.POX.RFL.OVOI":[]}}
+վ~{"structure" : ["վ"], "tags" : {"NT.POX.PV.OVOI":[]}}
+ցվ~{"structure" : ["ց","վ"], "tags" : {"NT.POX.RFL.OVOI":[]}}
+ացն~{"structure" : ["աց","ն"], "tags" : {"NT.POX.IMPF.CS.OVOI":[]}}
+ացր~{"structure" : ["ացր"], "tags" : {"NT.POX.PRFV.CS.OVOI":[]}}
+եցն~{"structure" : ["եց","ն"], "tags" : {"NT.POX.IMPF.CS.OVOI":[]}}
+ցն~{"structure" : ["ց","ն"], "tags" : {"NT.POX.IMPF.CS.OVOI":[]}}
+եցր~{"structure" : ["եցր"], "tags" : {"NT.POX.PRFV.CS.OVOI":[]}}
+ցր~{"structure" : ["ցր"], "tags" : {"NT.POX.PRFV.CS.OVOI":[]}}

@@ -1,0 +1,131 @@
+բզբզ~{"structure" : ["բզբզ"], "tags" : {"STM.NAT" : []}}
+բզզ~{"structure" : ["բզզ"], "tags" : {"STM.NAT" : []}}
+բըզզ~{"structure" : ["բըզզ"], "tags" : {"STM.NAT":[]}}
+բլ~{"structure" : ["բլ"], "tags" : {"STM.NAT":[]}}
+բլբլ~{"structure" : ["բլբլ"], "tags" : {"STM.NAT" : []}}
+բլթ~{"structure" : ["բլթ"], "tags" : {"STM.NAT":[]}}
+բլթբլթ~{"structure" : ["բլթբլթ"], "tags" : {"STM.NAT":[]}}
+գզ~{"structure" : ["գզ"], "tags" : {"STM.NAT":[]}}
+գըզզ~{"structure" : ["գըզզ"], "tags" : {"STM.NAT":[]}}
+գռռ~{"structure" : ["գռռ"], "tags" : {"STM.NAT" : []}}
+գվգվ~{"structure" : ["գվգվ"], "tags" : {"STM.NAT" : []}}
+դզ~{"structure" : ["դզ"], "tags" : {"STM.NAT":[]}}
+դխկ~{"structure" : ["դխկ"], "tags" : {"STM.NAT" : []}}
+դռ~{"structure" : ["դռ"], "tags" : {"STM.NAT":[]}}
+դրխկ~{"structure" : ["դրխկ"], "tags" : {"STM.NAT" : []}}
+դրմփ~{"structure" : ["դրմփ"], "tags" : {"STM.NAT" : []}}
+զռ~{"structure" : ["զռ"], "tags" : {"STM.NAT":[]}}
+զրընգ~{"structure" : ["զրընգ"], "tags" : {"STM.NAT":[]}}
+թըռռ~{"structure" : ["թըռռ"], "tags" : {"STM.NAT":[]}}
+թխկ~{"structure" : ["թխկ"], "tags" : {"STM.NAT" : []}}
+թմփ~{"structure" : ["թմփ"], "tags" : {"STM.NAT" : []}}
+թմփթմփ~{"structure" : ["թմփթմփ"], "tags" : {"STM.NAT" : []}}
+թշ~{"structure" : ["թշ"], "tags" : {"STM.NAT" : []}}
+թշթշ~{"structure" : ["թշթշ"], "tags" : {"STM.NAT" : []}}
+թշշ~{"structure" : ["թշշ"], "tags" : {"STM.NAT" : []}}
+թռռ~{"structure" : ["թռռ"], "tags" : {"STM.NAT":[]}}
+թրթռ~{"structure" : ["թրթռ"], "tags" : {"STM.RPTV" : []}}
+խզբզ~{"structure" : ["խզբզ"], "tags" : {"STM.RPTV" : []}}
+խկ~{"structure" : ["խկ"], "tags" : {"STM.NAT":[]}}
+խնթ~{"structure" : ["խնթ"], "tags" : {"STM.NAT":[]}}
+խշ~{"structure" : ["խշ"], "tags" : {"STM.NAT":[]}}
+խշխշ~{"structure" : ["խշխշ"], "tags" : {"STM.NAT" : []}}
+խռ~{"structure" : ["խռ"], "tags" : {"STM.NAT":[]}}
+խռխռ~{"structure" : ["խռխռ"], "tags" : {"STM.NAT" : []}}
+խռմփ~{"structure" : ["խռմփ"], "tags" : {"STM.RPTV" : []}}
+ծեծկռտ~{"structure" : ["ծեծկռտ"], "tags" : {"STM.RPTV" : []}}
+ծլվլ~{"structure" : ["ծլվլ"], "tags" : {"STM.RPTV" : []}}
+ծռմռ~{"structure" : ["ծռմռ"], "tags" : {"STM.RPTV" : []}}
+ծվ~{"structure" : ["ծվ"], "tags" : {"STM.NAT":[]}}
+ծվծվ~{"structure" : ["ծվծվ"], "tags" : {"STM.NAT":[]}}
+կաթկթ~{"structure" : ["կաթկթ"], "tags" : {"STM.RPTV" : []}}
+կայծկլտ~{"structure" : ["կայծկլտ"], "tags" : {"STM.RPTV" : []}}
+կըլըկ~{"structure" : ["կըլըկ"], "tags" : {"STM.NAT":[]}}
+կլկ~{"structure" : ["կլկ"], "tags" : {"STM.NAT":[]}}
+կճ~{"structure" : ["կճ"], "tags" : {"STM.NAT":[]}}
+կչ~{"structure" : ["կչ"], "tags" : {"STM.NAT":[]}}
+կչկչ~{"structure" : ["կչկչ"], "tags" : {"STM.NAT":[]}}
+կռ~{"structure" : ["կռ"], "tags" : {"STM.NAT":[]}}
+կռլու~{"structure" : ["կռլու"], "tags" : {"STM.NAT":[]}}
+կտ~{"structure" : ["կտ"], "tags" : {"STM.NAT":[]}}
+կտկտ~{"structure" : ["կտկտ"], "tags" : {"STM.NAT" : []}}
+ճըռռ~{"structure" : ["ճըռռ"], "tags" : {"STM.NAT":[]}}
+ճռ~{"structure" : ["ճռ"], "tags" : {"STM.NAT":[]}}
+մփ~{"structure" : ["մփ"], "tags" : {"STM.NAT":[]}}
+նվ~{"structure" : ["նվ"], "tags" : {"STM.NAT":[]}}
+չըխկ~{"structure" : ["չըխկ"], "tags" : {"STM.NAT":[]}}
+չըրըխկ~{"structure" : ["չըրըխկ"], "tags" : {"STM.NAT":[]}}
+չրախկ~{"structure" : ["չրախկ"], "tags" : {"STM.NAT":[]}}
+վըզզ~{"structure" : ["վըզզ"], "tags" : {"STM.NAT":[]}}
+տզ~{"structure" : ["տզ"], "tags" : {"STM.NAT":[]}}
+տըզզ~{"structure" : ["տըզզ"], "tags" : {"STM.NAT":[]}}
+տռ~{"structure" : ["տռ"], "tags" : {"STM.NAT":[]}}
+փնթ~{"structure" : ["փնթ"], "tags" : {"STM.NAT":[]}}
+փսփս~{"structure" : ["փսփս"], "tags" : {"STM.NAT":[]}}
+ֆշ~{"structure" : ["ֆշ"], "tags" : {"STM.NAT":[]}}
+հռհռ~{"structure" : ["հռհռ"], "tags" : {"STM.NAT" : []}}
+ճպ~{"structure" : ["ճպ"], "tags" : {"STM.NAT" : []}}
+ճպճպ~{"structure" : ["ճպճպ"], "tags" : {"STM.NAT" : []}}
+ճռճռ~{"structure" : ["ճռճռ"], "tags" : {"STM.NAT" : []}}
+ճռնչ~{"structure" : ["ճռնչ"], "tags" : {"STM.NAT" : []}}
+ճռռ~{"structure" : ["ճռռ"], "tags" : {"STM.NAT" : []}}
+ճռվռ~{"structure" : ["ճռվռ"], "tags" : {"STM.NAT" : []}}
+ճռռ~{"structure" : ["ճռռ"], "tags" : {"STM.NAT" : []}}
+ճռվ~{"structure" : ["ճռվ"], "tags" : {"STM.NAT" : []}}
+մզզ~{"structure" : ["մզզ"], "tags" : {"STM.NAT" : []}}
+մլավ~{"structure" : ["մլավ"], "tags" : {"STM.NAT" : []}}
+մռմռ~{"structure" : ["մռմռ"], "tags" : {"STM.NAT" : []}}
+մռնչ~{"structure" : ["մռնչ"], "tags" : {"STM.NAT" : []}}
+մտմտ~{"structure" : ["մտմտ"], "tags" : {"STM.NAT" : []}}
+մրթմրթ~{"structure" : ["մրթմրթ"], "tags" : {"STM.NAT" : []}}
+շխկ~{"structure" : ["շխկ"], "tags" : {"STM.NAT" : []}}
+շշ~{"structure" : ["շշ"], "tags" : {"STM.NAT" : []}}
+շշնջ~{"structure" : ["շշնջ"], "tags" : {"STM.NAT" : []}}
+շվշվ~{"structure" : ["շվշվ"], "tags" : {"STM.NAT" : []}}
+շրխկ~{"structure" : ["շրխկ"], "tags" : {"STM.NAT" : []}}
+շրխկշրխկ~{"structure" : ["շրխկշրխկ"], "tags" : {"STM.NAT" : []}}
+շրմփ~{"structure" : ["շրմփ"], "tags" : {"STM.NAT" : []}}
+շփշփ~{"structure" : ["շփշփ"], "tags" : {"STM.NAT" : []}}
+ոռն~{"structure" : ["ոռն"], "tags" : {"STM.NAT" : []}}
+չխկ~{"structure" : ["չխկ"], "tags" : {"STM.NAT" : []}}
+չխկչխկ~{"structure" : ["չխկչխկ"], "tags" : {"STM.NAT" : []}}
+չրխկ~{"structure" : ["չրխկ"], "tags" : {"STM.NAT" : []}}
+պաչպչ~{"structure" : ["պաչպչ"], "tags" : {"STM.NAT" : []}}
+պսպղ~{"structure" : ["պսպղ"], "tags" : {"STM.NAT" : []}}
+սվսվ~{"structure" : ["սվսվ"], "tags" : {"STM.NAT" : []}}
+վազվզ~{"structure" : ["վազվզ"], "tags" : {"STM.NAT" : []}}
+վառվռուն~{"structure" : ["վառվռուն"], "tags" : {"STM.NAT" : []}}
+վզ~{"structure" : ["վզ"], "tags" : {"STM.NAT" : []}}
+վզվզ~{"structure" : ["վզվզ"], "tags" : {"STM.NAT" : []}}
+վնգ~{"structure" : ["վնգ"], "tags" : {"STM.NAT" : []}}
+վնգվնգ~{"structure" : ["վնգվնգ"], "tags" : {"STM.NAT" : []}}
+վշ~{"structure" : ["վշ"], "tags" : {"STM.NAT" : []}}
+վշվշ~{"structure" : ["վշվշ"], "tags" : {"STM.NAT" : []}}
+տժժ~{"structure" : ["տժժ"], "tags" : {"STM.NAT" : []}}
+տժտժ~{"structure" : ["տժտժ"], "tags" : {"STM.NAT" : []}}
+տժ~{"structure" : ["տժ"], "tags" : {"STM.NAT" : []}}
+տժվժ~{"structure" : ["տժվժ"], "tags" : {"STM.NAT" : []}}
+տմբտմբ~{"structure" : ["տմբտմբ"], "tags" : {"STM.NAT" : []}}
+տնք~{"structure" : ["տնք"], "tags" : {"STM.NAT" : []}}
+տնքտնք~{"structure" : ["տնքտնք"], "tags" : {"STM.NAT" : []}}
+փայլփլ~{"structure" : ["փայլփլ"], "tags" : {"STM.NAT" : []}}
+փնթփնթ~{"structure" : ["փնթփնթ"], "tags" : {"STM.NAT" : []}}
+փշ~{"structure" : ["փշ"], "tags" : {"STM.NAT" : []}}
+փշշ~{"structure" : ["փշշ"], "tags" : {"STM.NAT" : []}}
+փշփշ~{"structure" : ["փշփշ"], "tags" : {"STM.NAT" : []}}
+փսփս~{"structure" : ["փսփս"], "tags" : {"STM.NAT" : []}}
+փրթ~{"structure" : ["փրթ"], "tags" : {"STM.NAT" : []}}
+փրթփրթ~{"structure" : ["փրթփրթ"], "tags" : {"STM.NAT" : []}}
+քրքր~{"structure" : ["քրքր"], "tags" : {"STM.NAT" : []}}
+ֆռռ~{"structure" : ["ֆռռ"], "tags" : {"STM.NAT" : []}}
+ֆռֆռ~{"structure" : ["ֆռֆռ"], "tags" : {"STM.NAT" : []}}
+ֆս~{"structure" : ["ֆս"], "tags" : {"STM.NAT" : []}}
+դրմբ~{"structure" : ["դրմբ"], "tags" : {"STM.NAT" : []}}
+կրճտ~{"structure" : ["կրճտ"], "tags" : {"STM.NAT" : []}}
+շրշ~{"structure" : ["շրշ"], "tags" : {"STM.NAT" : []}}
+ֆրթ~{"structure" : ["ֆրթ"], "tags" : {"STM.NAT" : []}}
+ֆրթֆրթ~{"structure" : ["ֆրթֆրթ"], "tags" : {"STM.NAT" : []}}
+փնչ~{"structure" : ["փնչ"], "tags" : {"STM.NAT":[]}}
+չռ~{"structure" : ["չռ"], "tags" : {"STM.NAT":[]}}
+չռչռ~{"structure" : ["չռչռ"], "tags" : {"STM.NAT":[]}}
+չռռ~{"structure" : ["չռռ"], "tags" : {"STM.NAT":[]}}

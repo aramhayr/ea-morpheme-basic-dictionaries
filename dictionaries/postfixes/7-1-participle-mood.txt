@@ -1,0 +1,24 @@
+ալիս~{"structure" : ["ալ", "իս"], "tags" : {"POX.SYN.HA.OMOO":[]}}
+ալու~{"structure" : ["ալ", "ու"], "tags" : {"POX.PRSP.HA.OMOO":[{"p":12, "n": true, "m" : false, "v":"PRFV"}]}}
+ած~{"structure" : ["ած"], "tags" : {"POX.ADJ":[], "POX.RSLT.OMOO":[]}}
+անում~{"structure" : ["ան", "ում"], "tags" : {"POX.NOUN.L.OCSE": [], "POX.CONT.OMOO":[]}}
+ա~{"structure" : ["ա"], "tags" : {"POX.PROH.2.OMOO":[]}}
+աք~{"structure" : ["աք"], "tags" : {"POX.PROH.2.PLU.OMOO":[]}}
+ել~{"structure" : ["ել"], "tags" : {"POX.INF.HE": [], "POX.PSTP.OMOO":[]}}
+ելիս~{"structure" : ["ել", "իս"], "tags" : {"POX.SYN.HE.OMOO":[]}}
+ելու~{"structure" : ["ել", "ու"], "tags" : {"POX.PRSP.HE.OMOO":[]}}
+եք~{"structure" : ["ե", "ք"], "tags" : {"POX.IMP.2.PLU.OMOO":[]}}
+ի~{"structure" : ["ի"], "tags" : {"POX.NOUN.DU": [], "POX.G": [], "POX.PTE.3.OMOO": [], "POX.NEG.OMOO": [], "POX.SBJ.FUT.3.OMOO":[]}}
+ին~{"structure" : ["ի", "ն"], "tags" : {"POX.NOUN.D": [], "POX.PTE.3.OMOO":[]}}
+իր~{"structure" : ["իր"], "tags" : {"POX.PTE.2":[], "POX.IMP.2.OMOO":[]}}
+իք~{"structure" : ["ի","ք"], "tags" : {"POX.NOUN": [], "POX.PTE.2.OMOO":[]}}
+ո՛ւ~{"structure" : ["ո՛ւ"], "tags" : {"POX.IMP.2.OMOO":[]}}
+ու~{"structure" : ["ու"], "tags" : {"POX.NOUN.G": [], "POX.PROH.2.OMOO":[]}}
+ում~{"structure" : ["ում"], "tags" : {"POX.NOUN": [{"p":5,"n":true,"m":true,"v":"NOUN"}], "POX.L.OCSE": [], "POX.CONT.OMOO":[]}}
+ված~{"structure" : ["վ","ած"], "tags" : {"POX.ADJ":[], "POX.RSLT.PV.OMOO":[]}}
+վող~{"structure" : ["վ", "ող"], "tags" : {"POX.NOML":[], "POX.PROG.PV.OMOO":[]}}
+ացվող~{"structure" : ["աց","վ","ող"], "tags" : {"POX.NOML":[], "POX.PROG.RFL.OMOO":[]}}
+ացնող~{"structure" : ["աց", "ն","ող"], "tags" : {"POX.NOML":[], "POX.PROG.CS.OMOO":[]}}
+եցվող~{"structure" : ["եց","վ","ող"], "tags" : {"POX.NOML":[], "POX.PROG.RFL.OMOO":[]}}
+եցնող~{"structure" : ["եց", "ն","ող"], "tags" : {"POX.NOML":[], "POX.PROG.CS.OMOO":[]}}
+ող~{"structure" : ["ող"], "tags" : {"POX.NOML":[], "POX.PROG.OMOO":[]}}

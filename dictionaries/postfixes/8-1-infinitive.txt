@@ -1,0 +1,2 @@
+ալ~{"structure" : ["ալ"], "tags" : {"POX.INF.HA":[]}}
+ել~{"structure" : ["ել"], "tags" : {"POX.INF.HE": [], "POX.PSTP.OMOO":[]}}

@@ -1,0 +1,62 @@
+իստ~{"structure" : ["իստ"], "tags" : {"POX.NOUN" : []}}
+իզմ~{"structure" : ["իզմ"], "tags" : {"POX.NOUN" : []}}
+ակ~{"structure" : ["ակ"], "tags" : {"POX.NOML":[]}}
+ուկ~{"structure" : ["ուկ"], "tags" : {"POX.NOML":[]}}
+յակ~{"structure" : ["յակ"], "tags" : {"POX.NOUN":[]}}
+ան~{"structure" : ["ա","ն"], "tags" : {"POX.IMPF.HA.OASP":[], "STM.IMPF":[], "POX.ADJ": [], "POX.NOUN.DA.N": [], "POX.NOUN.DA.G":[], "POX.SBJ.FUT.3.PLU":[], "POX.PTE.3.PLU":[]}}
+արան~{"structure" : ["ար","ա","ն"], "tags" : {"POX.NOUN":[]}}
+արար~{"structure" : ["արար"], "tags" : {"POX.NOUN": [], "POX.ADJ":[]}}
+անք~{"structure" : ["ան", "ք"], "tags" : {"T.POX.HA.SBJ.FUT.1.PLU.OMOO":[], "T.POX.HA.PTE.1.PLU.OMOO":[], "T.POX.COLL":[{"p":0,"n":false,"m":true,"v":"ANIM"}], "POX.NOUN":[{"p":0,"n":true,"m":true,"v":"ANIM"}]}}
+անց~{"structure" : ["անց"], "tags" : {"POX.NOUN.G.PLU":[]}}
+արկ~{"structure" : ["արկ"], "tags" : {"POX.NOUN":[], "POX.DUAL":[]}}
+արք~{"structure" : ["ար","ք"], "tags" : {"POX.NOUN":[]}}
+աց~{"structure" : ["ա", "ց"], "tags" : {"POX.NOML":[], "POX.PTE.3":[], "POX.PRFV.HA.OASP":[]}}
+ավարի~{"structure" : ["ավարի"], "tags" : {"POX.ADJ": []}}
+ավոր~{"structure" : ["ա","վոր"], "tags" : {"POX.NOUN": [], "POX.ADJ": [], "POX.DUAL":[]}}
+եվոր~{"structure" : ["ե","վոր"], "tags" : {"POX.NOUN": [], "POX.ADJ": [], "POX.DUAL":[]}}
+եղեն~{"structure" : ["եղեն"], "tags" : {"POX.NOUN":[]}}
+ելի~{"structure" : ["ել","ի"], "tags" : {"POX.NOUN": [], "POX.ADJ":[]}}
+իկ~{"structure" : ["իկ"], "tags" : {"POX.NOUN": [], "POX.ADJ":[]}}
+իչք~{"structure" : ["իչք"], "tags" : {"POX.NOUN":[]}}
+յուն~{"structure" : ["յուն"], "tags" : {"POX.NOUN": [], "POX.ADJ":[]}}
+որդ~{"structure" : ["որդ"], "tags" : {"POX.NUM.ORD": [], "POX.ADJ": [], "POX.NOUN":[]}}
+րորդ~{"structure" : ["րորդ"], "tags" : {"POX.NUM.ORD": []}}
+ոն~{"structure" : ["ո","ն"], "tags" : {"POX.NOUN":[]}}
+ոց~{"structure" : ["ոց"], "tags" : {"POX.NOUN":[]}}
+անոց~{"structure" : ["ան", "ոց"], "tags" : {"POX.NOUN":[]}}
+վածք~{"structure" : ["վ","ած","ք"], "tags" : {"POX.NOUN":[]}}
+եցվածք~{"structure" : ["եց","վ","ած","ք"], "tags" : {"POX.NOUN":[]}}
+ում~{"structure" : ["ում"], "tags" : {"POX.NOUN": [], "POX.NOUN.L.OCSE": [], "POX.CONT.OMOO":[]}}
+ույթ~{"structure" : ["ույթ"], "tags" : {"POX.NOUN":[]}}
+ուստ~{"structure" : ["ուստ"], "tags" : {"POX.NOUN": [], "POX.ADJ":[]}}
+ստ~{"structure" : ["ստ"], "tags" : {"NT.POX.NOUN":[], "NT.POX.ADJ":[], "NT.POX.MULT":[]}}
+ուք~{"structure" : ["ու","ք"], "tags" : {"POX.NOUN":[]}}
+ք~{"structure" : ["ք"], "tags" : {"POX.NOUN":[]}}
+ունք~{"structure" : ["ուն","ք"], "tags" : {"POX.NOUN.PLU":[], "POX.NOUN":[]}}
+մունք~{"structure" : ["մ","ուն","ք"], "tags" : {"POX.NOUN":[]}}
+վող~{"structure" : ["վ", "ող"], "tags" : {"POX.NOML":[], "POX.PROG.PV.OMOO":[]}}
+ացվող~{"structure" : ["աց","վ","ող"], "tags" : {"POX.NOML":[], "POX.PROG.RFL.OMOO":[]}}
+ացնող~{"structure" : ["աց", "ն","ող"], "tags" : {"POX.NOML":[], "POX.PROG.CS.OMOO":[]}}
+եցվող~{"structure" : ["եց","վ","ող"], "tags" : {"POX.NOML":[], "POX.PROG.RFL.OMOO":[]}}
+եցնող~{"structure" : ["եց", "ն","ող"], "tags" : {"POX.NOML":[], "POX.PROG.CS.OMOO":[]}}
+ող~{"structure" : ["ող"], "tags" : {"POX.NOML":[], "POX.PROG.OMOO":[]}}
+ալիք~{"structure" : ["ալ", "ի", "ք"], "tags" : {"POX.NOUN":[]}}
+ելիք~{"structure" : ["ել", "ի", "ք"], "tags" : {"POX.NOUN":[]}}
+վալիք~{"structure" : ["վ", "ալ", "ի", "ք"], "tags" : {"POX.NOUN":[]}}
+վելիք~{"structure" : ["վ", "ել", "ի", "ք"], "tags" : {"POX.NOUN":[]}}
+ապահ~{"structure" : ["ա", "պահ"], "tags" : {"POX.NOUN":[]}}
+աբան~{"structure" : ["ա", "բան"], "tags" : {"POX.NOUN":[], "POX.DUAL":[]}}
+ագործ~{"structure" : ["ա", "գործ"], "tags" : {"POX.NOUN":[]}}
+ադիր~{"structure" : ["ա", "դիր"], "tags" : {"POX.NOUN":[]}}
+ախոս~{"structure" : ["ախոս"], "tags" : {"POX.NOUN":[]}}
+եբան~{"structure" : ["ե", "բան"], "tags" : {"POX.NOUN":[]}}
+ավաճառ~{"structure" : ["ա", "վաճառ"], "tags" : {"POX.NOUN":[]}}
+ապետ~{"structure" : ["ա", "պետ"], "tags" : {"POX.NOUN":[]}}
+ատեր~{"structure" : ["ա", "տեր"], "tags" : {"POX.NOUN":[]}}
+ատուր~{"structure" : ["ա", "տուր"], "tags" : {"POX.NOUN":[]}}
+ամաս~{"structure" : ["ա", "մաս"], "tags" : {"POX.NOML":[]}}
+աձեւ~{"structure" : ["ա", "ձեւ"], "tags" : {"POX.NOUN":[]}}
+ապան~{"structure" : ["ա", "պան"], "tags" : {"POX.NOUN":[]}}
+ապահ~{"structure" : ["ա", "պահ"], "tags" : {"POX.NOUN":[]}}
+ակազմ~{"structure" : ["ա", "կազմ"], "tags" : {"POX.NOUN":[]}}
+ազերծ~{"structure" : ["ա", "զերծ"], "tags" : {"POX.NOUN":[]}}
